@@ -1,0 +1,277 @@
+{
+  "version": "1.0.0",
+  "language": "mr",
+  "category": "profanity",
+  "entries": [
+    {
+      "word": "भडवा",
+      "severity": "critical",
+      "variants": ["भडवी", "भडव्या"],
+      "context": ["directed"]
+    },
+    {
+      "word": "रांड",
+      "severity": "critical",
+      "variants": ["रांडच्या", "रांडेचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "झवाडी",
+      "severity": "critical",
+      "variants": ["झवाड्या", "झव"],
+      "context": ["directed"]
+    },
+    {
+      "word": "आईझवाड्या",
+      "severity": "critical",
+      "variants": ["आईच्या झवाड्या"],
+      "context": ["directed"]
+    },
+    {
+      "word": "चूत",
+      "severity": "critical",
+      "variants": ["चुतीया"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "लवडा",
+      "severity": "high",
+      "variants": ["लवड्या", "लवडे"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "गांड",
+      "severity": "high",
+      "variants": ["गांडू", "गांडीत"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "मादरचोद",
+      "severity": "critical",
+      "variants": ["मायला झवला", "आयला झवला"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बहिणचोद",
+      "severity": "critical",
+      "variants": ["बहिणीला झवला"],
+      "context": ["directed"]
+    },
+    {
+      "word": "हरामी",
+      "severity": "high",
+      "variants": ["हरामखोर", "हरामजादा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "साला",
+      "severity": "medium",
+      "variants": ["साल्या", "सालं"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "कुत्र्या",
+      "severity": "medium",
+      "variants": ["कुत्र्याच्या", "कुत्रा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "गाढव",
+      "severity": "medium",
+      "variants": ["गाढवा", "गाढवाच्या"],
+      "context": ["directed"]
+    },
+    {
+      "word": "डुक्कर",
+      "severity": "medium",
+      "variants": ["डुकराच्या"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बैल",
+      "severity": "medium",
+      "variants": ["बैला", "बैलोबा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "टाकाऊ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "बावळट",
+      "severity": "low",
+      "variants": ["बावळ्या"],
+      "context": ["directed"]
+    },
+    {
+      "word": "मूर्ख",
+      "severity": "low",
+      "variants": ["मूर्खा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "वेडा",
+      "severity": "low",
+      "variants": ["वेडी", "वेड्या"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "पागल",
+      "severity": "low",
+      "variants": ["पागलखाना"],
+      "context": ["directed"]
+    },
+    {
+      "word": "नालायक",
+      "severity": "medium",
+      "variants": ["नालायका"],
+      "context": ["directed"]
+    },
+    {
+      "word": "कमीना",
+      "severity": "medium",
+      "variants": ["कमीने", "कमीनी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बेशरम",
+      "severity": "medium",
+      "variants": ["बेशरमा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "घाण",
+      "severity": "low",
+      "variants": ["घाणेरडा"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "निर्लज्ज",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "चोर",
+      "severity": "medium",
+      "variants": ["चोराच्या"],
+      "context": ["directed"]
+    },
+    {
+      "word": "लबाड",
+      "severity": "medium",
+      "variants": ["लबाडा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "फटका",
+      "severity": "medium",
+      "variants": ["फटके", "फटकावणे"],
+      "context": ["directed"]
+    },
+    {
+      "word": "मर",
+      "severity": "medium",
+      "variants": ["मर जा", "मेल्या"],
+      "context": ["directed"]
+    },
+    {
+      "word": "चालता हो",
+      "severity": "low",
+      "variants": ["चल निघ", "चालता हो"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बकवास",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "फालतू",
+      "severity": "low",
+      "variants": ["फालतूगिरी"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "बदमाश",
+      "severity": "medium",
+      "variants": ["बदमाशी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "गुंड",
+      "severity": "medium",
+      "variants": ["गुंडा", "गुंडागिरी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "तोंड बंद कर",
+      "severity": "low",
+      "variants": ["तोंड बंद ठेव"],
+      "context": ["directed"]
+    },
+    {
+      "word": "खडूस",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ढोंगी",
+      "severity": "medium",
+      "variants": ["ढोंग"],
+      "context": ["directed"]
+    },
+    {
+      "word": "पाजी",
+      "severity": "medium",
+      "variants": ["पाज्या"],
+      "context": ["directed"]
+    },
+    {
+      "word": "नीच",
+      "severity": "medium",
+      "variants": ["नीचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "दुष्ट",
+      "severity": "medium",
+      "variants": ["दुष्टा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "शैतान",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "नर्क",
+      "severity": "low",
+      "variants": ["नरकात जा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "भिकारी",
+      "severity": "medium",
+      "variants": ["भिकार्‍या"],
+      "context": ["directed"]
+    },
+    {
+      "word": "टपोरी",
+      "severity": "medium",
+      "variants": ["टपोरीगिरी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "लफंगा",
+      "severity": "medium",
+      "variants": ["लफंगागिरी"],
+      "context": ["directed"]
+    }
+  ]
+}

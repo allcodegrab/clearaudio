@@ -1,0 +1,116 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: write
+  packages: write
+
+env:
+  NODE_VERSION: '20'
+
+jobs:
+  # =============================================================================
+  # Build and Release
+  # =============================================================================
+  release:
+    name: Build and Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run tests
+        run: npm run test
+
+      - name: Build extension
+        run: npm run build:prod
+
+      - name: Get version from tag
+        id: version
+        run: echo "VERSION=${GITHUB_REF#refs/tags/v}" >> $GITHUB_OUTPUT
+
+      - name: Update manifest version
+        run: |
+          VERSION=${{ steps.version.outputs.VERSION }}
+          jq ".version = \"$VERSION\"" dist/manifest.json > dist/manifest.json.tmp
+          mv dist/manifest.json.tmp dist/manifest.json
+
+      - name: Create Chrome extension zip
+        run: |
+          cd dist
+          zip -r ../shudhvaani-chrome-v${{ steps.version.outputs.VERSION }}.zip .
+          cd ..
+
+      - name: Create Firefox extension zip (if applicable)
+        run: |
+          # Firefox-specific manifest modifications would go here
+          cp -r dist dist-firefox
+          # Modify manifest for Firefox compatibility
+          cd dist-firefox
+          zip -r ../shudhvaani-firefox-v${{ steps.version.outputs.VERSION }}.zip .
+          cd ..
+
+      - name: Generate changelog
+        id: changelog
+        uses: conventional-changelog/conventional-changelog-action@v5
+        with:
+          preset: 'conventionalcommits'
+          outputFile: 'CHANGELOG.md'
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: ShudhVaani v${{ steps.version.outputs.VERSION }}
+          body: |
+            ## ShudhVaani v${{ steps.version.outputs.VERSION }}
+
+            ### Installation
+
+            #### Chrome / Edge / Brave
+            1. Download `shudhvaani-chrome-v${{ steps.version.outputs.VERSION }}.zip`
+            2. Unzip the file
+            3. Go to `chrome://extensions`
+            4. Enable "Developer mode"
+            5. Click "Load unpacked" and select the unzipped folder
+
+            #### Firefox
+            1. Download `shudhvaani-firefox-v${{ steps.version.outputs.VERSION }}.zip`
+            2. Go to `about:debugging`
+            3. Click "This Firefox"
+            4. Click "Load Temporary Add-on"
+            5. Select the zip file
+
+            ### Changes
+
+            ${{ steps.changelog.outputs.changelog }}
+
+          files: |
+            shudhvaani-chrome-v${{ steps.version.outputs.VERSION }}.zip
+            shudhvaani-firefox-v${{ steps.version.outputs.VERSION }}.zip
+          draft: false
+          prerelease: ${{ contains(github.ref, 'alpha') || contains(github.ref, 'beta') || contains(github.ref, 'rc') }}
+
+      - name: Upload release artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-v${{ steps.version.outputs.VERSION }}
+          path: |
+            shudhvaani-chrome-v${{ steps.version.outputs.VERSION }}.zip
+            shudhvaani-firefox-v${{ steps.version.outputs.VERSION }}.zip
+          retention-days: 90

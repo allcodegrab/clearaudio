@@ -1,0 +1,168 @@
+name: Feature Request
+description: Suggest a new feature or enhancement for ShudhVaani
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature! We value community input in making ShudhVaani better for Indian families.
+
+  - type: checkboxes
+    id: existing-request
+    attributes:
+      label: Checklist
+      description: Please confirm the following before submitting
+      options:
+        - label: I have searched for existing feature requests and this hasn't been suggested yet
+          required: true
+        - label: This feature aligns with ShudhVaani's privacy-first philosophy
+          required: true
+
+  - type: dropdown
+    id: feature-type
+    attributes:
+      label: Feature Type
+      description: What type of feature are you requesting?
+      options:
+        - New Language Support
+        - New Filter Category
+        - UI/UX Improvement
+        - Performance Improvement
+        - Settings/Configuration
+        - Word List Addition
+        - Platform Support
+        - Accessibility
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem does this feature solve?
+      placeholder: |
+        I'm frustrated when...
+        It's difficult to...
+        Currently there's no way to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe your ideal solution
+      placeholder: |
+        I would like the extension to...
+        The feature should allow users to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered any alternative solutions?
+      placeholder: |
+        An alternative could be...
+        I also thought about...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: user-segment
+    attributes:
+      label: Who Benefits?
+      description: Which user segment would benefit most?
+      options:
+        - Parents with children
+        - Joint families
+        - Educators
+        - Women's safety
+        - Content-conscious individuals
+        - All users
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language-relevance
+    attributes:
+      label: Language Relevance
+      description: Is this feature related to specific languages?
+      options:
+        - All languages
+        - Hindi
+        - Tamil
+        - Telugu
+        - Bengali
+        - Marathi
+        - New language support
+        - Not language-specific
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use Case Example
+      description: Describe a specific scenario where this feature would help
+      placeholder: |
+        When watching a movie with my family...
+        During a classroom session...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How important is this feature to you?
+      options:
+        - "Critical: Can't use extension without it"
+        - "High: Would significantly improve experience"
+        - "Medium: Nice to have"
+        - "Low: Minor improvement"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy Considerations
+      description: Does this feature affect privacy?
+      options:
+        - label: This feature can be implemented without sending data externally
+        - label: This feature requires user consent/opt-in
+        - label: This feature involves new permissions
+
+  - type: textarea
+    id: mockups
+    attributes:
+      label: Mockups/Screenshots
+      description: If applicable, add mockups or screenshots
+      placeholder: Drag and drop images here...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Any other context about the feature request
+      placeholder: Similar features exist in...
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      description: Would you be interested in contributing to this feature?
+      options:
+        - label: I would like to contribute code for this feature
+        - label: I would like to help test this feature
+        - label: I can provide word lists or translations

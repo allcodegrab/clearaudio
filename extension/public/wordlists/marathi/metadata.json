@@ -1,0 +1,25 @@
+{
+  "language": {
+    "code": "mr",
+    "name": "Marathi",
+    "nativeName": "मराठी",
+    "script": "Devanagari",
+    "direction": "ltr"
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2026-02-14",
+  "contributors": ["ShudhVaani Team"],
+  "coverage": {
+    "profanity": "complete",
+    "casteism": "complete",
+    "sexism": "none",
+    "communalism": "none",
+    "aggression": "none"
+  },
+  "availableFiles": [
+    "profanity.json",
+    "casteism.json",
+    "minglish.json"
+  ],
+  "notes": "Marathi word lists with Devanagari script and romanized (Minglish) variants. Includes profanity and caste-based discrimination terms."
+}

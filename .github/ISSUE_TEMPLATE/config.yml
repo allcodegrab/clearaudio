@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/shudhvaani/shudhvaani/tree/main/docs
+    about: Read the documentation before opening an issue
+  - name: Discussions
+    url: https://github.com/shudhvaani/shudhvaani/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: Security Vulnerabilities
+    url: https://github.com/shudhvaani/shudhvaani/security/policy
+    about: Report security vulnerabilities responsibly

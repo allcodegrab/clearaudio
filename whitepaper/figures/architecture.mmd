@@ -1,0 +1,70 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#4F46E5', 'primaryTextColor': '#fff', 'primaryBorderColor': '#4338CA', 'lineColor': '#6366F1', 'secondaryColor': '#E0E7FF', 'tertiaryColor': '#F5F3FF'}}}%%
+
+flowchart TB
+    subgraph BrowserTab["🌐 Browser Tab"]
+        Media["📺 Video/Audio Content<br/>(YouTube, Netflix, etc.)"]
+        ContentScript["📜 Content Script"]
+        AudioCapture["🎤 Audio Capture<br/>(Web Audio API)"]
+        FilterActions["🔇 Filter Actions<br/>(Mute/Beep/Duck)"]
+        StatusOverlay["📊 Status Overlay"]
+    end
+
+    subgraph ServiceWorker["⚙️ Service Worker (Background)"]
+        MessageRouter["📨 Message Router"]
+        StateManager["💾 State Manager"]
+        SettingsManager["⚙️ Settings Manager"]
+        TabManager["📑 Tab Manager"]
+        Statistics["📈 Statistics"]
+    end
+
+    subgraph OffscreenDoc["🔒 Offscreen Document (Audio Processing)"]
+        subgraph AudioPipeline["Audio Pipeline"]
+            Resampler["🔄 Resampler<br/>(44.1kHz → 16kHz)"]
+            VAD["🔊 Voice Activity<br/>Detection"]
+            Buffer["📦 Audio Buffer<br/>(2s chunks)"]
+        end
+
+        subgraph DetectionEngine["🔍 Detection Engine"]
+            Whisper["🗣️ Whisper STT<br/>(WASM)"]
+            KeywordMatcher["🔤 Keyword Matcher<br/>(Aho-Corasick)"]
+            ContextClassifier["🧠 Context Classifier<br/>(IndicBERT)"]
+            ToneAnalyzer["🎵 Tone Analyzer<br/>(MFCC + MLP)"]
+        end
+
+        DecisionFusion["⚖️ Decision Fusion"]
+    end
+
+    subgraph Storage["💿 Storage Layer"]
+        IndexedDB["📁 IndexedDB<br/>(Models ~86MB)"]
+        ChromeStorage["☁️ Chrome Storage<br/>(Settings)"]
+    end
+
+    Media --> ContentScript
+    ContentScript --> AudioCapture
+    AudioCapture --> MessageRouter
+    MessageRouter --> Resampler
+    Resampler --> VAD
+    VAD --> Buffer
+    Buffer --> Whisper
+    Whisper --> KeywordMatcher
+    KeywordMatcher --> ContextClassifier
+    ContextClassifier --> ToneAnalyzer
+    ToneAnalyzer --> DecisionFusion
+    DecisionFusion --> MessageRouter
+    MessageRouter --> FilterActions
+    FilterActions --> Media
+    MessageRouter --> StatusOverlay
+
+    StateManager <--> MessageRouter
+    SettingsManager <--> ChromeStorage
+    TabManager <--> MessageRouter
+    Statistics <--> MessageRouter
+
+    IndexedDB <--> DetectionEngine
+
+    style BrowserTab fill:#E0E7FF,stroke:#4F46E5
+    style ServiceWorker fill:#FEF3C7,stroke:#F59E0B
+    style OffscreenDoc fill:#D1FAE5,stroke:#10B981
+    style Storage fill:#FEE2E2,stroke:#EF4444
+    style DetectionEngine fill:#ECFDF5,stroke:#059669
+    style AudioPipeline fill:#F0FDF4,stroke:#22C55E

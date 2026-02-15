@@ -1,0 +1,249 @@
+{
+  "version": "1.0.0",
+  "language": "bn",
+  "category": "profanity",
+  "script": "roman",
+  "entries": [
+    {
+      "word": "magi",
+      "severity": "critical",
+      "variants": ["maagi", "magir", "magii"],
+      "context": ["directed"]
+    },
+    {
+      "word": "khanki",
+      "severity": "critical",
+      "variants": ["khankir bachcha", "khankir", "khankie"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chudi",
+      "severity": "critical",
+      "variants": ["chud", "chudachudi", "choda"],
+      "context": ["directed"]
+    },
+    {
+      "word": "madarchod",
+      "severity": "critical",
+      "variants": ["ma chod", "machod", "maa chod"],
+      "context": ["directed"]
+    },
+    {
+      "word": "banchod",
+      "severity": "critical",
+      "variants": ["bon chod", "benchod", "bonchod"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bhoda",
+      "severity": "critical",
+      "variants": ["bhodai", "bhodar", "voda"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "bara",
+      "severity": "high",
+      "variants": ["bada", "barar"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "gud",
+      "severity": "critical",
+      "variants": ["guder", "gude"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "pond",
+      "severity": "high",
+      "variants": ["pod", "pud"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "harami",
+      "severity": "high",
+      "variants": ["haramjada", "haraamee", "haraami"],
+      "context": ["directed"]
+    },
+    {
+      "word": "shala",
+      "severity": "medium",
+      "variants": ["sala", "salar", "shalar"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "shuorer bachcha",
+      "severity": "high",
+      "variants": ["shuer", "shuor", "suorer bachcha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kuttar bachcha",
+      "severity": "high",
+      "variants": ["kutta", "kukurer bachcha", "kuttar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gadha",
+      "severity": "medium",
+      "variants": ["gadhar", "godha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bolod",
+      "severity": "medium",
+      "variants": ["boloder", "bolda"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chor",
+      "severity": "medium",
+      "variants": ["chorer bachcha", "chora"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bodmash",
+      "severity": "medium",
+      "variants": ["badmash", "bodmashi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bejonma",
+      "severity": "high",
+      "variants": ["bejonmar", "bejanma"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jaroj",
+      "severity": "high",
+      "variants": ["jaroj sontan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gandu",
+      "severity": "high",
+      "variants": ["gaandu", "gand"],
+      "context": ["directed"]
+    },
+    {
+      "word": "boka",
+      "severity": "low",
+      "variants": ["bokachoda", "bokaa"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "pagol",
+      "severity": "low",
+      "variants": ["pagla", "paglami"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "hotovaga",
+      "severity": "medium",
+      "variants": ["hotobhaga", "hotobhagi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "noradham",
+      "severity": "high",
+      "variants": ["naradham"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chamar",
+      "severity": "critical",
+      "variants": ["chamaaar"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "nosto",
+      "severity": "medium",
+      "variants": ["nosta", "nashta"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chechora",
+      "severity": "medium",
+      "variants": ["chachora"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nyaka",
+      "severity": "low",
+      "variants": ["naeka", "nyakami"],
+      "context": ["directed"]
+    },
+    {
+      "word": "faltu",
+      "severity": "low",
+      "variants": ["faaltu", "faltoo"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "bekub",
+      "severity": "low",
+      "variants": ["bekuf", "bekubh"],
+      "context": ["directed"]
+    },
+    {
+      "word": "murkho",
+      "severity": "low",
+      "variants": ["murkhota", "moorkkho"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nongra",
+      "severity": "medium",
+      "variants": ["nongrami"],
+      "context": ["directed"]
+    },
+    {
+      "word": "mor",
+      "severity": "medium",
+      "variants": ["more ja", "morga", "mor ja"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chagol",
+      "severity": "medium",
+      "variants": ["chagoler bachcha", "chagla"],
+      "context": ["directed"]
+    },
+    {
+      "word": "luchcha",
+      "severity": "medium",
+      "variants": ["lucchami", "lucha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chodna",
+      "severity": "critical",
+      "variants": ["chudna"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bal",
+      "severity": "high",
+      "variants": ["baal", "bal chir"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "langta",
+      "severity": "medium",
+      "variants": ["lengta", "langot"],
+      "context": ["directed"]
+    },
+    {
+      "word": "thog",
+      "severity": "medium",
+      "variants": ["thogbaj", "thug"],
+      "context": ["directed"]
+    },
+    {
+      "word": "motlobbaj",
+      "severity": "medium",
+      "variants": ["motlob baj"],
+      "context": ["directed"]
+    }
+  ]
+}

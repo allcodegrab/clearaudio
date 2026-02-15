@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Coverage
+coverage/
+
+# IDE
+.idea/
+.vscode/
+
+# Cache
+.cache/
+*.tsbuildinfo
+
+# Package lock files
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Generated files
+*.min.js
+*.min.css
+
+# Binary files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.woff
+*.woff2
+*.eot
+*.ttf
+*.otf
+
+# WASM files
+*.wasm
+*.bin
+
+# Public assets that shouldn't be formatted
+public/icons/
+public/_locales/
+
+# Changelog (generated)
+CHANGELOG.md

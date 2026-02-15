@@ -1,0 +1,20 @@
+{
+  "language": {
+    "code": "en",
+    "name": "English",
+    "nativeName": "English",
+    "script": "Latin",
+    "direction": "ltr"
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2024-01-15",
+  "contributors": ["ShudhVaani Team"],
+  "coverage": {
+    "profanity": "complete",
+    "casteism": "none",
+    "sexism": "partial",
+    "communalism": "none",
+    "aggression": "none"
+  },
+  "notes": "English profanity word list with UK/US/AU regional variations. Includes slurs, insults, and offensive terms with severity levels and context tags."
+}

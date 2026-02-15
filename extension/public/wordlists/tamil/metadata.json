@@ -1,0 +1,25 @@
+{
+  "language": {
+    "code": "ta",
+    "name": "Tamil",
+    "nativeName": "தமிழ்",
+    "script": "Tamil",
+    "direction": "ltr"
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2026-02-14",
+  "contributors": ["ShudhVaani Team"],
+  "coverage": {
+    "profanity": "complete",
+    "casteism": "complete",
+    "sexism": "none",
+    "communalism": "none",
+    "aggression": "none"
+  },
+  "availableFiles": [
+    "profanity.json",
+    "casteism.json",
+    "tanglish.json"
+  ],
+  "notes": "Tamil word lists with native script and romanized (Tanglish) variants. Includes profanity and caste-based discrimination terms."
+}

@@ -1,0 +1,41 @@
+# ShudhVaani CODEOWNERS
+# These owners will be requested for review when someone opens a pull request
+# that modifies code they own.
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owners for everything
+* @shudhvaani/maintainers
+
+# Core extension code
+/src/background/ @shudhvaani/core-team
+/src/content/ @shudhvaani/core-team
+/src/offscreen/ @shudhvaani/core-team
+
+# Detection engine
+/src/detection/ @shudhvaani/ml-team
+/src/models/ @shudhvaani/ml-team
+
+# Word lists - community can contribute
+/src/wordlists/ @shudhvaani/wordlist-maintainers
+
+# UI components
+/src/popup/ @shudhvaani/ui-team
+/src/options/ @shudhvaani/ui-team
+
+# Shared utilities
+/src/shared/ @shudhvaani/core-team
+
+# Configuration files
+/*.json @shudhvaani/maintainers
+/*.config.* @shudhvaani/maintainers
+/tsconfig*.json @shudhvaani/maintainers
+
+# CI/CD
+/.github/ @shudhvaani/devops-team
+
+# Documentation
+/docs/ @shudhvaani/docs-team
+/*.md @shudhvaani/docs-team
+
+# Tests
+/tests/ @shudhvaani/qa-team

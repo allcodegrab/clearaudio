@@ -1,0 +1,258 @@
+{
+  "version": "1.0.0",
+  "language": "ta",
+  "category": "profanity",
+  "script": "roman",
+  "entries": [
+    {
+      "word": "thevdiya",
+      "severity": "critical",
+      "variants": ["thevidiya", "thevudiya", "thevadiya", "thevidya", "tevdiya"],
+      "context": ["directed"]
+    },
+    {
+      "word": "otha",
+      "severity": "critical",
+      "variants": ["ootha", "oothaa", "odha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pundai",
+      "severity": "critical",
+      "variants": ["punda", "poondai", "pundei"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "sunni",
+      "severity": "high",
+      "variants": ["sunnii", "sunnie", "chunni"],
+      "context": ["standalone"],
+      "falsePositives": ["sunny", "sunnier"]
+    },
+    {
+      "word": "koothi",
+      "severity": "critical",
+      "variants": ["koothi", "kuthi", "kuthii"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "poda",
+      "severity": "medium",
+      "variants": ["podaa", "podra", "po da"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "podi",
+      "severity": "medium",
+      "variants": ["podii", "po di"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "naaye",
+      "severity": "medium",
+      "variants": ["naay", "naayi", "naai", "naye"],
+      "context": ["directed"]
+    },
+    {
+      "word": "oombu",
+      "severity": "high",
+      "variants": ["oombhu", "umbu", "oombhavan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "thayoli",
+      "severity": "critical",
+      "variants": ["thaaiyoli", "thaayoli", "thayooli"],
+      "context": ["directed"]
+    },
+    {
+      "word": "koothi magan",
+      "severity": "critical",
+      "variants": ["koothimagan", "kuthi magan", "kuthimagan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "soothu",
+      "severity": "high",
+      "variants": ["sooththu", "suthu", "soothi"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "porukki",
+      "severity": "high",
+      "variants": ["poruki", "porukkii", "porukki payal"],
+      "context": ["directed"]
+    },
+    {
+      "word": "loosu",
+      "severity": "low",
+      "variants": ["lusu", "loossu", "loose"],
+      "context": ["directed", "casual"],
+      "falsePositives": ["loose change", "loose fit"]
+    },
+    {
+      "word": "muttaal",
+      "severity": "low",
+      "variants": ["mutal", "muttal", "muttaaal"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kazhuthai",
+      "severity": "medium",
+      "variants": ["kaluthai", "kazhudhai", "kaludai"],
+      "context": ["directed"]
+    },
+    {
+      "word": "erumai",
+      "severity": "medium",
+      "variants": ["erumei", "erumaai"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ayokkiyan",
+      "severity": "medium",
+      "variants": ["ayokkiya", "ayokiyan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pottai",
+      "severity": "high",
+      "variants": ["potai", "pottei"],
+      "context": ["directed"],
+      "notes": "LGBTQ+ slur"
+    },
+    {
+      "word": "sandaalan",
+      "severity": "high",
+      "variants": ["sandalaan", "chandalan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "naari",
+      "severity": "medium",
+      "variants": ["naaari", "narri"],
+      "context": ["directed"]
+    },
+    {
+      "word": "vesi",
+      "severity": "critical",
+      "variants": ["vesii", "veshi", "vaesi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "madayan",
+      "severity": "medium",
+      "variants": ["madaiyan", "madan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "paithiyam",
+      "severity": "medium",
+      "variants": ["paithiyakaran", "paitiyam"],
+      "context": ["directed"]
+    },
+    {
+      "word": "tharitthiram",
+      "severity": "medium",
+      "variants": ["tharidram", "tharitram"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pokiri",
+      "severity": "medium",
+      "variants": ["pokkiri", "pokri"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kayavan",
+      "severity": "medium",
+      "variants": ["kaiyavan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "parayaan",
+      "severity": "critical",
+      "variants": ["parayan", "paraian", "parai"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "sakkili",
+      "severity": "critical",
+      "variants": ["chakili", "sakkiliyan"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "pallan",
+      "severity": "critical",
+      "variants": ["palla", "pallar"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "keezh jaathi",
+      "severity": "high",
+      "variants": ["keezh jathi", "keezjaathi", "kizh jaathi"],
+      "context": ["directed"],
+      "notes": "Lower caste slur"
+    },
+    {
+      "word": "saavu",
+      "severity": "medium",
+      "variants": ["sethu po", "saagada", "saaga"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ozhi",
+      "severity": "medium",
+      "variants": ["ozhiyada", "ozhi da"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pannimagan",
+      "severity": "high",
+      "variants": ["panni magan", "pani magan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "theenda thakaatha",
+      "severity": "high",
+      "variants": ["theendaathakaatha", "thinda thakatha"],
+      "context": ["directed"],
+      "notes": "Untouchability reference"
+    },
+    {
+      "word": "adi jaathi",
+      "severity": "high",
+      "variants": ["adijaathi", "adisaathi"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "serikkaran",
+      "severity": "high",
+      "variants": ["seri karan", "cherikaran"],
+      "context": ["directed"],
+      "notes": "Slum/caste area slur"
+    },
+    {
+      "word": "thittikku",
+      "severity": "medium",
+      "variants": ["thittikudu", "thittu"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kolaikaran",
+      "severity": "high",
+      "variants": ["kolai karan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "thirudan",
+      "severity": "medium",
+      "variants": ["thiruttu", "thiruttupayal"],
+      "context": ["directed"]
+    }
+  ]
+}

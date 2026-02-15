@@ -1,0 +1,203 @@
+{
+  "version": "1.0.0",
+  "language": "te",
+  "category": "casteism",
+  "entries": [
+    {
+      "word": "మాల",
+      "severity": "critical",
+      "variants": ["మాలోడు", "మాలది"],
+      "context": ["directed"],
+      "notes": "Highly offensive caste slur"
+    },
+    {
+      "word": "మాదిగ",
+      "severity": "critical",
+      "variants": ["మాదిగోడు", "మాదిగది"],
+      "context": ["directed"]
+    },
+    {
+      "word": "చమార్",
+      "severity": "critical",
+      "variants": ["చమారోడు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "అంటరాని",
+      "severity": "high",
+      "variants": ["అంటరానివాడు"],
+      "context": ["directed"],
+      "notes": "Untouchable reference"
+    },
+    {
+      "word": "నీచజాతి",
+      "severity": "critical",
+      "variants": ["నీచ జాతి"],
+      "context": ["directed"]
+    },
+    {
+      "word": "దళితుడు",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Offensive when used mockingly"
+    },
+    {
+      "word": "హరిజన్",
+      "severity": "medium",
+      "variants": ["హరిజనుడు"],
+      "context": ["directed"],
+      "notes": "Considered patronizing"
+    },
+    {
+      "word": "పంచముడు",
+      "severity": "critical",
+      "variants": ["పంచమ జాతి"],
+      "context": ["directed"],
+      "notes": "Fifth caste slur"
+    },
+    {
+      "word": "బడుగు",
+      "severity": "high",
+      "variants": ["బడుగోడు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "జాతి వివక్ష",
+      "severity": "high",
+      "variants": ["కులవివక్ష"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "తక్కువ జాతి",
+      "severity": "high",
+      "variants": ["తక్కువ కులం"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ఎక్కువ జాతి",
+      "severity": "medium",
+      "variants": ["ఎక్కువ కులం"],
+      "context": ["standalone"],
+      "notes": "Caste supremacist terminology"
+    },
+    {
+      "word": "వర్ణాశ్రమం",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Caste hierarchy reference"
+    },
+    {
+      "word": "అగ్రవర్ణం",
+      "severity": "medium",
+      "variants": ["అగ్ర వర్ణం"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "శూద్రుడు",
+      "severity": "high",
+      "variants": ["శూద్ర"],
+      "context": ["directed"],
+      "notes": "Derogatory when used as insult"
+    },
+    {
+      "word": "చండాలుడు",
+      "severity": "critical",
+      "variants": ["చండాల"],
+      "context": ["directed"]
+    },
+    {
+      "word": "మనువాదం",
+      "severity": "high",
+      "variants": ["మనుస్మృతి"],
+      "context": ["standalone"],
+      "notes": "Caste hierarchy justification"
+    },
+    {
+      "word": "బ్రాహ్మణేతర",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Context-dependent"
+    },
+    {
+      "word": "అధమజాతి",
+      "severity": "critical",
+      "variants": ["అధమ జాతి"],
+      "context": ["directed"]
+    },
+    {
+      "word": "అస్పృశ్యత",
+      "severity": "high",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Untouchability concept"
+    },
+    {
+      "word": "కులతత్వం",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "చేరివాసం",
+      "severity": "high",
+      "variants": ["చేరి"],
+      "context": ["directed"],
+      "notes": "Slum/caste area reference"
+    },
+    {
+      "word": "కమ్మ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory when used as insult"
+    },
+    {
+      "word": "రెడ్డి",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory when used mockingly"
+    },
+    {
+      "word": "కాపు",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "గొల్ల",
+      "severity": "medium",
+      "variants": ["గొల్లోడు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "బలిజ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "యాదవ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory when used mockingly"
+    },
+    {
+      "word": "ఎరుకల",
+      "severity": "high",
+      "variants": ["ఎరుకలోడు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "బయటివాడు",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Exclusion based on caste"
+    }
+  ]
+}

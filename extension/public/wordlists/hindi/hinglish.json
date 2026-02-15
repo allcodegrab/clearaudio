@@ -1,0 +1,1086 @@
+{
+  "version": "1.0.0",
+  "language": "hi",
+  "category": "profanity",
+  "script": "roman",
+  "entries": [
+    {
+      "word": "bhadwa",
+      "severity": "critical",
+      "variants": ["bhadwe", "bhadwi", "bhadva", "bhadve"],
+      "context": ["directed"]
+    },
+    {
+      "word": "randi",
+      "severity": "critical",
+      "variants": ["randy", "rundi", "randiyan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chutiya",
+      "severity": "high",
+      "variants": ["chutiye", "chootiya", "chootiye", "chutiyo", "chtiya", "chutia"],
+      "context": ["directed"]
+    },
+    {
+      "word": "madarchod",
+      "severity": "critical",
+      "variants": ["mc", "m.c.", "madarc**d", "maderchod", "madar chod", "madarchode"],
+      "context": ["directed"]
+    },
+    {
+      "word": "behenchod",
+      "severity": "critical",
+      "variants": ["bc", "b.c.", "bhenchod", "behen chod", "bhenchode", "bhnchod", "banchod"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gaand",
+      "severity": "high",
+      "variants": ["gand", "gaandu", "gandu", "gaandfat", "gandfat"],
+      "context": ["standalone", "directed"]
+    },
+    {
+      "word": "lund",
+      "severity": "high",
+      "variants": ["lauda", "laude", "loda", "lode", "lundh", "lnd"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "chut",
+      "severity": "critical",
+      "variants": ["choot", "chuth"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "bhosdike",
+      "severity": "critical",
+      "variants": ["bhosdi", "bhosdiwale", "bhosda", "bhosdika", "bhosadike", "bosdk", "bsdk"],
+      "context": ["directed"]
+    },
+    {
+      "word": "harami",
+      "severity": "high",
+      "variants": ["haramzada", "haramzadi", "haraamzada", "haraami"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kamina",
+      "severity": "medium",
+      "variants": ["kamine", "kamini", "kameena", "kameene"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kutta",
+      "severity": "medium",
+      "variants": ["kutte", "kutiya", "kuttey"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kutiya",
+      "severity": "high",
+      "variants": ["kuttiya", "kutia"],
+      "context": ["directed"]
+    },
+    {
+      "word": "saala",
+      "severity": "medium",
+      "variants": ["saale", "saali", "sala", "sale", "sali"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "gadha",
+      "severity": "low",
+      "variants": ["gadhe", "gadaha", "gadahey"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ullu",
+      "severity": "low",
+      "variants": ["ullu ka pattha", "ullu ke pathhe", "ullu ka patha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bewakoof",
+      "severity": "low",
+      "variants": ["bewkoof", "bevkoof", "bevakoof"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "pagal",
+      "severity": "low",
+      "variants": ["paagal", "pagla", "pagli"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "nalayak",
+      "severity": "medium",
+      "variants": ["nalaayak"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nikamma",
+      "severity": "medium",
+      "variants": ["nikamme", "nikammi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jhootha",
+      "severity": "low",
+      "variants": ["jhoothi", "jhoothe", "jhutha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chor",
+      "severity": "low",
+      "variants": ["chori"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gunda",
+      "severity": "medium",
+      "variants": ["gunde", "gundey"],
+      "context": ["directed"]
+    },
+    {
+      "word": "badtameez",
+      "severity": "medium",
+      "variants": ["badtameezi", "badtmeez"],
+      "context": ["directed"]
+    },
+    {
+      "word": "besharam",
+      "severity": "medium",
+      "variants": ["besharmi", "beshram"],
+      "context": ["directed"]
+    },
+    {
+      "word": "neech",
+      "severity": "medium",
+      "variants": ["neechta", "neecha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ghatiya",
+      "severity": "medium",
+      "variants": ["ghatia"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ganwar",
+      "severity": "medium",
+      "variants": ["ganvaar", "gavaar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jahil",
+      "severity": "medium",
+      "variants": ["jaahil"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bhikari",
+      "severity": "medium",
+      "variants": ["bhikarin", "bhikhari"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chhinal",
+      "severity": "high",
+      "variants": ["chinal"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chakka",
+      "severity": "high",
+      "variants": ["chakke", "chhakka"],
+      "context": ["directed"],
+      "notes": "Derogatory for transgender"
+    },
+    {
+      "word": "hijra",
+      "severity": "high",
+      "variants": ["hijde", "hijda", "hijray"],
+      "context": ["directed"],
+      "notes": "Derogatory when used as insult"
+    },
+    {
+      "word": "tatti",
+      "severity": "low",
+      "variants": ["tatti khao", "tty"],
+      "context": ["casual"]
+    },
+    {
+      "word": "suar",
+      "severity": "medium",
+      "variants": ["suar ka baccha", "suwar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bakwas",
+      "severity": "low",
+      "variants": ["bakwaas", "bkwas"],
+      "context": ["standalone", "directed"]
+    },
+    {
+      "word": "faaltu",
+      "severity": "low",
+      "variants": ["faltu", "faltoo"],
+      "context": ["directed"]
+    },
+    {
+      "word": "behooda",
+      "severity": "medium",
+      "variants": ["behooda"],
+      "context": ["directed"]
+    },
+    {
+      "word": "marjaa",
+      "severity": "high",
+      "variants": ["mar ja", "marjao", "mar jao", "marjaake"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jahannum",
+      "severity": "medium",
+      "variants": ["jahannum mein ja", "jahannam"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bhad mein ja",
+      "severity": "high",
+      "variants": ["bhad mein jao", "bhaad mein ja"],
+      "context": ["directed"]
+    },
+    {
+      "word": "aukat",
+      "severity": "medium",
+      "variants": ["aukaat", "aukat mein reh", "apni aukat mein reh"],
+      "context": ["directed"]
+    },
+    {
+      "word": "teri maa ki",
+      "severity": "critical",
+      "variants": ["tmkc", "t.m.k.c.", "teri maa", "tmk"],
+      "context": ["directed"]
+    },
+    {
+      "word": "tera baap",
+      "severity": "medium",
+      "variants": ["tere baap ka", "baap ka maal"],
+      "context": ["directed"]
+    },
+    {
+      "word": "thappad",
+      "severity": "medium",
+      "variants": ["thappad marunga", "chaanta"],
+      "context": ["directed"]
+    },
+    {
+      "word": "joota",
+      "severity": "medium",
+      "variants": ["joota marunga", "joote marunga", "juta"],
+      "context": ["directed"]
+    },
+    {
+      "word": "naali ka keeda",
+      "severity": "high",
+      "variants": ["nali ka kida"],
+      "context": ["directed"]
+    },
+    {
+      "word": "lafanga",
+      "severity": "medium",
+      "variants": ["lafange", "lafandey"],
+      "context": ["directed"]
+    },
+    {
+      "word": "luchha",
+      "severity": "medium",
+      "variants": ["luchchi", "lucha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "aawara",
+      "severity": "medium",
+      "variants": ["awara", "awaaragardi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gobar",
+      "severity": "medium",
+      "variants": ["gobar ganesh"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dhakkan",
+      "severity": "low",
+      "variants": ["dhhakan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "tharki",
+      "severity": "medium",
+      "variants": ["tharkee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "raand",
+      "severity": "critical",
+      "variants": ["raandwa"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dalla",
+      "severity": "high",
+      "variants": ["dalli", "dalley"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chinaal",
+      "severity": "high",
+      "variants": ["chinal"],
+      "context": ["directed"]
+    },
+    {
+      "word": "item",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Objectifying women"
+    },
+    {
+      "word": "maal",
+      "severity": "high",
+      "variants": ["mast maal"],
+      "context": ["directed"],
+      "notes": "Objectifying women"
+    },
+    {
+      "word": "pataka",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Objectifying"
+    },
+    {
+      "word": "bomb",
+      "severity": "medium",
+      "variants": ["bomb hai"],
+      "context": ["directed"],
+      "notes": "Objectifying"
+    },
+    {
+      "word": "chamar",
+      "severity": "critical",
+      "variants": ["chamaar", "chamari"],
+      "context": ["directed"],
+      "notes": "Casteist slur"
+    },
+    {
+      "word": "bhangi",
+      "severity": "critical",
+      "variants": ["bhangin"],
+      "context": ["directed"],
+      "notes": "Casteist slur"
+    },
+    {
+      "word": "chuhra",
+      "severity": "critical",
+      "variants": ["chuhre", "chuhri"],
+      "context": ["directed"],
+      "notes": "Casteist slur"
+    },
+    {
+      "word": "neech jaat",
+      "severity": "critical",
+      "variants": ["neech jaati", "neechi jaat"],
+      "context": ["directed"],
+      "notes": "Casteist slur"
+    },
+    {
+      "word": "achoot",
+      "severity": "critical",
+      "variants": ["achhoot"],
+      "context": ["directed"],
+      "notes": "Casteist - untouchable"
+    },
+    {
+      "word": "kameeni",
+      "severity": "medium",
+      "variants": ["kaminey"],
+      "context": ["directed"]
+    },
+    {
+      "word": "sulli",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Religious/communal slur"
+    },
+    {
+      "word": "jihadi",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Religious slur"
+    },
+    {
+      "word": "katwa",
+      "severity": "critical",
+      "variants": ["katue", "katuwa"],
+      "context": ["directed"],
+      "notes": "Religious slur"
+    },
+    {
+      "word": "mulla",
+      "severity": "medium",
+      "variants": ["mullah", "mulle"],
+      "context": ["directed"],
+      "notes": "Religious reference - offensive in context"
+    },
+    {
+      "word": "pandit",
+      "severity": "low",
+      "variants": ["pundit"],
+      "context": ["directed"],
+      "notes": "Offensive when used mockingly"
+    },
+    {
+      "word": "baman",
+      "severity": "medium",
+      "variants": ["brahmin"],
+      "context": ["directed"],
+      "notes": "Offensive in some contexts"
+    },
+    {
+      "word": "dhobi",
+      "severity": "medium",
+      "variants": ["dhobin"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "naai",
+      "severity": "medium",
+      "variants": ["nai", "naain"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "mochi",
+      "severity": "high",
+      "variants": ["mochin"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "mehtar",
+      "severity": "critical",
+      "variants": ["mehtrani"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "kala",
+      "severity": "medium",
+      "variants": ["kali", "kaalu", "kaliya"],
+      "context": ["directed"],
+      "notes": "Colorist slur"
+    },
+    {
+      "word": "mota",
+      "severity": "low",
+      "variants": ["moti", "motey", "mottu"],
+      "context": ["directed"]
+    },
+    {
+      "word": "patla",
+      "severity": "low",
+      "variants": ["patli", "sukha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "langda",
+      "severity": "high",
+      "variants": ["langdi", "langra"],
+      "context": ["directed"],
+      "notes": "Ableist slur"
+    },
+    {
+      "word": "andha",
+      "severity": "medium",
+      "variants": ["andhi", "andhey"],
+      "context": ["directed"],
+      "notes": "Ableist when used as insult"
+    },
+    {
+      "word": "bahra",
+      "severity": "medium",
+      "variants": ["bahri", "behri"],
+      "context": ["directed"],
+      "notes": "Ableist when used as insult"
+    },
+    {
+      "word": "gunga",
+      "severity": "medium",
+      "variants": ["gungi", "goonga"],
+      "context": ["directed"],
+      "notes": "Ableist when used as insult"
+    },
+    {
+      "word": "pagalkhana",
+      "severity": "medium",
+      "variants": ["pagal khane", "paagalkhana"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dimaag kharab",
+      "severity": "medium",
+      "variants": ["dimag kharab"],
+      "context": ["directed"]
+    },
+    {
+      "word": "sanki",
+      "severity": "low",
+      "variants": ["sankee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jhakki",
+      "severity": "low",
+      "variants": ["jhakkee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "namard",
+      "severity": "high",
+      "variants": ["namrad"],
+      "context": ["directed"]
+    },
+    {
+      "word": "napunsak",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "chudail",
+      "severity": "medium",
+      "variants": ["churail"],
+      "context": ["directed"]
+    },
+    {
+      "word": "daayan",
+      "severity": "medium",
+      "variants": ["dayan", "dayini"],
+      "context": ["directed"]
+    },
+    {
+      "word": "manhoos",
+      "severity": "medium",
+      "variants": ["menhoos", "manhoosiyat"],
+      "context": ["directed"]
+    },
+    {
+      "word": "abhaga",
+      "severity": "medium",
+      "variants": ["abhagi", "abhagin"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kalmunha",
+      "severity": "medium",
+      "variants": ["kalmunhi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gaddaar",
+      "severity": "medium",
+      "variants": ["gaddar", "gaddari"],
+      "context": ["directed"]
+    },
+    {
+      "word": "namakharam",
+      "severity": "medium",
+      "variants": ["namak haram"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dhokebaaz",
+      "severity": "medium",
+      "variants": ["dhokebaaj", "dhokhebaaz"],
+      "context": ["directed"]
+    },
+    {
+      "word": "beimaan",
+      "severity": "medium",
+      "variants": ["beimaani", "beiman"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pakhandi",
+      "severity": "medium",
+      "variants": ["pakhandee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dhongi",
+      "severity": "medium",
+      "variants": ["dhongee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "makkar",
+      "severity": "medium",
+      "variants": ["makkaar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chaalak",
+      "severity": "low",
+      "variants": ["chalak"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dhurt",
+      "severity": "medium",
+      "variants": ["dhoort"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kapti",
+      "severity": "medium",
+      "variants": ["kaptee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "swaarthi",
+      "severity": "low",
+      "variants": ["swarthi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "laalchi",
+      "severity": "low",
+      "variants": ["lalchi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kanjoos",
+      "severity": "low",
+      "variants": ["kanjos"],
+      "context": ["directed"]
+    },
+    {
+      "word": "matlabi",
+      "severity": "low",
+      "variants": ["matlabee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nirlajj",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "badzubaan",
+      "severity": "medium",
+      "variants": ["bad zubaan"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gaalibaaz",
+      "severity": "medium",
+      "variants": ["gaali baaz"],
+      "context": ["directed"]
+    },
+    {
+      "word": "tuchh",
+      "severity": "medium",
+      "variants": ["tuchha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gira hua",
+      "severity": "medium",
+      "variants": ["giri hui"],
+      "context": ["directed"]
+    },
+    {
+      "word": "khadoos",
+      "severity": "low",
+      "variants": ["khados"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chidchida",
+      "severity": "low",
+      "variants": ["chidchidi", "chirchira"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jhagdalu",
+      "severity": "low",
+      "variants": ["jhagdaloo"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ziddi",
+      "severity": "low",
+      "variants": ["ziddee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dimag ki dahi",
+      "severity": "medium",
+      "variants": ["dimaag ki dahi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "sar khao",
+      "severity": "medium",
+      "variants": ["sar khana"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jaan kha",
+      "severity": "medium",
+      "variants": ["jaan khaoge"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bhains ki aankh",
+      "severity": "low",
+      "variants": ["bhains ki ankh"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "teri behen ki",
+      "severity": "critical",
+      "variants": ["tbk"],
+      "context": ["directed"]
+    },
+    {
+      "word": "teri gaand mein",
+      "severity": "critical",
+      "variants": ["tgm"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chod de",
+      "severity": "high",
+      "variants": ["chodde", "chhod de"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pel de",
+      "severity": "high",
+      "variants": ["pelde"],
+      "context": ["directed"]
+    },
+    {
+      "word": "maar dunga",
+      "severity": "medium",
+      "variants": ["marunga", "maar denge"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kaat dunga",
+      "severity": "high",
+      "variants": ["kaat denge", "kaatenge"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jala dunga",
+      "severity": "high",
+      "variants": ["jala denge"],
+      "context": ["directed"]
+    },
+    {
+      "word": "khoon pi jaunga",
+      "severity": "critical",
+      "variants": ["khoon pi lunga"],
+      "context": ["directed"]
+    },
+    {
+      "word": "zinda nahi chodunga",
+      "severity": "critical",
+      "variants": ["zinda nahi chodenge"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dekh lunga",
+      "severity": "low",
+      "variants": ["dekh lena", "dekhte hai"],
+      "context": ["directed"]
+    },
+    {
+      "word": "teri khair nahi",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "chal nikal",
+      "severity": "low",
+      "variants": ["nikal", "nikal yahan se"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bhag",
+      "severity": "low",
+      "variants": ["bhag ja", "bhaag", "bhaago"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chup",
+      "severity": "low",
+      "variants": ["chup reh", "chup kar", "chup ho ja"],
+      "context": ["directed"]
+    },
+    {
+      "word": "muh band kar",
+      "severity": "medium",
+      "variants": ["munh band kar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "fat gayi",
+      "severity": "medium",
+      "variants": ["phat gayi", "fatt gayi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ghrint",
+      "severity": "medium",
+      "variants": ["ghrinit"],
+      "context": ["directed"]
+    },
+    {
+      "word": "laantan malamat",
+      "severity": "medium",
+      "variants": ["laanat"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dhikkar",
+      "severity": "medium",
+      "variants": ["dhikkaar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "fitkaar",
+      "severity": "medium",
+      "variants": ["phitkaar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kulaangaar",
+      "severity": "high",
+      "variants": ["kulangaar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "charsi",
+      "severity": "medium",
+      "variants": ["charsee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nashedi",
+      "severity": "medium",
+      "variants": ["nashedee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "sharabi",
+      "severity": "medium",
+      "variants": ["sharabee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ganjedi",
+      "severity": "medium",
+      "variants": ["ganjedee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "afsosi",
+      "severity": "low",
+      "variants": ["afsos"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nikhattu",
+      "severity": "medium",
+      "variants": ["nikhattoo"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nithalla",
+      "severity": "medium",
+      "variants": ["nithalle", "nithalley"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bekaar",
+      "severity": "low",
+      "variants": ["bekar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "wahiyat",
+      "severity": "medium",
+      "variants": ["wahiyaat"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ganda",
+      "severity": "low",
+      "variants": ["gandi", "gandey"],
+      "context": ["directed"]
+    },
+    {
+      "word": "sada hua",
+      "severity": "medium",
+      "variants": ["sada huwa"],
+      "context": ["directed"]
+    },
+    {
+      "word": "keeda",
+      "severity": "low",
+      "variants": ["keedey", "kida"],
+      "context": ["directed"]
+    },
+    {
+      "word": "makkhi",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "cockroach",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "saanp",
+      "severity": "low",
+      "variants": ["saamp", "naag"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chuha",
+      "severity": "low",
+      "variants": ["chooha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "macchar",
+      "severity": "low",
+      "variants": ["machchhar"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kaala bandar",
+      "severity": "high",
+      "variants": ["kala bandar"],
+      "context": ["directed"],
+      "notes": "Racist slur"
+    },
+    {
+      "word": "pakisani",
+      "severity": "medium",
+      "variants": ["paki"],
+      "context": ["directed"],
+      "notes": "Xenophobic when used as slur"
+    },
+    {
+      "word": "bangladeshi",
+      "severity": "low",
+      "variants": ["bangla"],
+      "context": ["directed"],
+      "notes": "Xenophobic when used as slur"
+    },
+    {
+      "word": "bihari",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Regional slur when used offensively"
+    },
+    {
+      "word": "madrasi",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Regional slur"
+    },
+    {
+      "word": "chinki",
+      "severity": "critical",
+      "variants": ["chinky", "china"],
+      "context": ["directed"],
+      "notes": "Racist slur against Northeast Indians/East Asians"
+    },
+    {
+      "word": "nepali",
+      "severity": "medium",
+      "variants": ["bahadur"],
+      "context": ["directed"],
+      "notes": "Ethnic slur when used offensively"
+    },
+    {
+      "word": "bhaiyya",
+      "severity": "low",
+      "variants": ["bhaiya"],
+      "context": ["directed"],
+      "notes": "Can be derogatory for North Indians"
+    },
+    {
+      "word": "maaru",
+      "severity": "medium",
+      "variants": ["marwari"],
+      "context": ["directed"],
+      "notes": "Regional reference - can be offensive"
+    },
+    {
+      "word": "gujju",
+      "severity": "low",
+      "variants": ["gujrati"],
+      "context": ["directed"],
+      "notes": "Regional reference - can be offensive"
+    },
+    {
+      "word": "mallu",
+      "severity": "low",
+      "variants": ["malayali"],
+      "context": ["directed"],
+      "notes": "Regional reference - can be offensive"
+    },
+    {
+      "word": "tambi",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Regional reference - can be offensive"
+    },
+    {
+      "word": "kaala kaluta",
+      "severity": "high",
+      "variants": ["kala kaluta"],
+      "context": ["directed"],
+      "notes": "Colorist slur"
+    },
+    {
+      "word": "kariyan",
+      "severity": "high",
+      "variants": ["kariya", "kallu"],
+      "context": ["directed"],
+      "notes": "Colorist slur"
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "version": "1.0.0",
+  "language": "ta",
+  "category": "profanity",
+  "entries": [
+    {
+      "word": "தேவடியா",
+      "severity": "critical",
+      "variants": ["தேவிடியா", "தேவ்டியா"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ஓத்தா",
+      "severity": "critical",
+      "variants": ["ஓத்த"],
+      "context": ["directed"]
+    },
+    {
+      "word": "புண்டை",
+      "severity": "critical",
+      "variants": ["புண்ட"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "சுன்னி",
+      "severity": "high",
+      "variants": ["சுண்ணி"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "கூதி",
+      "severity": "critical",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "போடா",
+      "severity": "medium",
+      "variants": ["போடி", "போங்கடா"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "நாய்",
+      "severity": "medium",
+      "variants": ["நாயே", "நாய் பயலே"],
+      "context": ["directed"]
+    },
+    {
+      "word": "பன்னி",
+      "severity": "medium",
+      "variants": ["பன்னிக்குட்டி"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ஊம்பு",
+      "severity": "high",
+      "variants": ["ஊம்புவான்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "வாயில ஒக்க",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "தாயோளி",
+      "severity": "critical",
+      "variants": ["தாயோளி பயலே"],
+      "context": ["directed"]
+    },
+    {
+      "word": "கூத்தி மகனே",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "சூத்து",
+      "severity": "high",
+      "variants": ["சூத்தில"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "பொறுக்கி",
+      "severity": "high",
+      "variants": ["பொறுக்கிப் பயல்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "லூசு",
+      "severity": "low",
+      "variants": ["லூஸ்"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "முட்டாள்",
+      "severity": "low",
+      "variants": ["முட்டாப்பயலே"],
+      "context": ["directed"]
+    },
+    {
+      "word": "கழுதை",
+      "severity": "medium",
+      "variants": ["கழுதைப்பயலே"],
+      "context": ["directed"]
+    },
+    {
+      "word": "எருமை",
+      "severity": "medium",
+      "variants": ["எருமைமாடு"],
+      "context": ["directed"]
+    },
+    {
+      "word": "கேவலம்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "அயோக்கியன்",
+      "severity": "medium",
+      "variants": ["அயோக்கியப்பயல்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "பொட்டை",
+      "severity": "high",
+      "variants": ["ஒன்பது"],
+      "context": ["directed"],
+      "notes": "Slur targeting LGBTQ+ individuals"
+    },
+    {
+      "word": "கிழவன்",
+      "severity": "low",
+      "variants": ["கிழவி"],
+      "context": ["directed"],
+      "notes": "Ageist slur"
+    },
+    {
+      "word": "சண்டாளன்",
+      "severity": "high",
+      "variants": ["சண்டாளி"],
+      "context": ["directed"]
+    },
+    {
+      "word": "நாறி",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "வேசி",
+      "severity": "critical",
+      "variants": ["வேசிப்பயல்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "அசிங்கம்",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "கொலைகாரன்",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "மடையன்",
+      "severity": "medium",
+      "variants": ["மடச்சி"],
+      "context": ["directed"]
+    },
+    {
+      "word": "பைத்தியம்",
+      "severity": "medium",
+      "variants": ["பைத்தியக்காரன்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "கேனை",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "தரித்திரம்",
+      "severity": "medium",
+      "variants": ["தரித்திரக்காரன்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "அநியாயக்காரன்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "குத்தி",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "சீலங்கெட்ட",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "வஞ்சகன்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "பேய்",
+      "severity": "low",
+      "variants": ["பேய்ப்பயலே"],
+      "context": ["directed"]
+    },
+    {
+      "word": "பிசாசு",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "நரகம்",
+      "severity": "low",
+      "variants": ["நரகத்துக்கு போ"],
+      "context": ["directed"]
+    },
+    {
+      "word": "செருப்படி",
+      "severity": "medium",
+      "variants": ["செருப்பால அடிக்கணும்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "திருட்டு",
+      "severity": "medium",
+      "variants": ["திருட்டுப்பயல்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "போக்கிரி",
+      "severity": "medium",
+      "variants": ["போக்கிரித்தனம்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "கயவன்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "அராஜகம்",
+      "severity": "medium",
+      "variants": ["அராஜகக்காரன்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "கேடு",
+      "severity": "low",
+      "variants": ["கேடுகெட்ட"],
+      "context": ["directed"]
+    },
+    {
+      "word": "சாவு",
+      "severity": "medium",
+      "variants": ["செத்துப்போ", "சாகடா"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ஒழி",
+      "severity": "medium",
+      "variants": ["ஒழியடா"],
+      "context": ["directed"]
+    },
+    {
+      "word": "தள்ளு",
+      "severity": "low",
+      "variants": ["தள்ளிப்போ"],
+      "context": ["directed"]
+    },
+    {
+      "word": "விலகு",
+      "severity": "low",
+      "variants": ["விலகிப்போ"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "ஒரத்துல போ",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "கீழான",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    }
+  ]
+}

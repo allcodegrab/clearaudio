@@ -1,0 +1,181 @@
+name: Word List Contribution
+description: Contribute words or phrases to improve detection
+title: "[WordList]: "
+labels: ["wordlist", "contribution"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve ShudhVaani's word lists! Your contribution helps protect more families.
+
+        **Important:** Word lists contain sensitive content by necessity. Please use clinical, neutral language in your descriptions.
+
+  - type: checkboxes
+    id: guidelines
+    attributes:
+      label: Contribution Guidelines
+      description: Please confirm the following
+      options:
+        - label: I have read the [WORDLIST_FORMAT.md](../docs/WORDLIST_FORMAT.md) specification
+          required: true
+        - label: These words are genuinely offensive in the specified context
+          required: true
+        - label: I have checked that these words don't already exist in the word lists
+          required: true
+        - label: I understand these words will be used for content filtering only
+          required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      description: Which language are these words for?
+      options:
+        - Hindi (Devanagari)
+        - Hindi (Romanized/Hinglish)
+        - Tamil (Tamil script)
+        - Tamil (Romanized/Tanglish)
+        - Telugu (Telugu script)
+        - Telugu (Romanized/Tenglish)
+        - Bengali (Bengali script)
+        - Bengali (Romanized/Banglish)
+        - Marathi (Devanagari)
+        - Marathi (Romanized/Minglish)
+        - English
+        - Gujarati (new language)
+        - Kannada (new language)
+        - Malayalam (new language)
+        - Punjabi (new language)
+        - Other (specify below)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which category do these words belong to?
+      options:
+        - Profanity (general abusive language)
+        - Casteism (caste-based slurs)
+        - Sexism (gender-based harassment)
+        - Communalism (religious hate speech)
+        - Aggression (threatening language)
+        - Multiple categories
+    validations:
+      required: true
+
+  - type: textarea
+    id: words
+    attributes:
+      label: Word List Entries
+      description: |
+        Provide words in JSON format following WORDLIST_FORMAT.md.
+        Include: word, severity, variants, context, and notes if needed.
+      placeholder: |
+        [
+          {
+            "word": "example_word",
+            "severity": "high",
+            "variants": ["variant1", "variant2"],
+            "context": ["directed"],
+            "notes": "Optional explanation"
+          }
+        ]
+      render: json
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity-distribution
+    attributes:
+      label: Severity Distribution
+      description: What severity levels are you contributing?
+      options:
+        - All critical severity
+        - All high severity
+        - All medium severity
+        - All low severity
+        - Mixed severities
+    validations:
+      required: true
+
+  - type: textarea
+    id: context-explanation
+    attributes:
+      label: Context Explanation
+      description: Explain the cultural/linguistic context for these words
+      placeholder: |
+        These words are commonly used in...
+        The severity is high because...
+        Regional variations include...
+    validations:
+      required: true
+
+  - type: textarea
+    id: false-positives
+    attributes:
+      label: Potential False Positives
+      description: Are there similar-sounding non-offensive words?
+      placeholder: |
+        "example" sounds similar to "example2" which means...
+        In certain dialects, this word can mean...
+    validations:
+      required: false
+
+  - type: input
+    id: region
+    attributes:
+      label: Regional Specificity
+      description: Is this word specific to a region?
+      placeholder: "North India, Maharashtra, Chennai area, etc."
+    validations:
+      required: false
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources/References
+      description: How did you verify these words are offensive?
+      placeholder: |
+        Personal knowledge as native speaker
+        Linguistic research
+        News reports
+    validations:
+      required: false
+
+  - type: dropdown
+    id: count
+    attributes:
+      label: Number of Words
+      description: How many words are you contributing?
+      options:
+        - 1-5 words
+        - 6-20 words
+        - 21-50 words
+        - 51-100 words
+        - 100+ words
+    validations:
+      required: true
+
+  - type: input
+    id: attribution
+    attributes:
+      label: Attribution Preference
+      description: How would you like to be credited?
+      placeholder: "GitHub username, Anonymous, Full name, etc."
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Notes
+      description: Any other context or information
+      placeholder: |
+        These words are evolving...
+        Modern usage differs from traditional...
+    validations:
+      required: false

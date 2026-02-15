@@ -1,0 +1,199 @@
+{
+  "version": "1.0.0",
+  "language": "mr",
+  "category": "casteism",
+  "entries": [
+    {
+      "word": "चांभार",
+      "severity": "critical",
+      "variants": ["चांभारांचा", "चमार"],
+      "context": ["directed"],
+      "notes": "Highly offensive caste slur"
+    },
+    {
+      "word": "महार",
+      "severity": "critical",
+      "variants": ["महाराचा"],
+      "context": ["directed"],
+      "notes": "Highly offensive caste slur"
+    },
+    {
+      "word": "मांग",
+      "severity": "critical",
+      "variants": ["मांगाचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ढोर",
+      "severity": "critical",
+      "variants": ["ढोराचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "अस्पृश्य",
+      "severity": "high",
+      "variants": ["अस्पृश्यता"],
+      "context": ["directed"],
+      "notes": "Untouchability concept"
+    },
+    {
+      "word": "नीच जात",
+      "severity": "critical",
+      "variants": ["नीच जातीचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "उच्च जात",
+      "severity": "medium",
+      "variants": ["उच्च जातीचा"],
+      "context": ["standalone"],
+      "notes": "Caste supremacist terminology"
+    },
+    {
+      "word": "जात पाळणे",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "जातीयवाद",
+      "severity": "high",
+      "variants": ["जातीयवादी"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "खालची जात",
+      "severity": "high",
+      "variants": ["खालच्या जातीचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "वरची जात",
+      "severity": "medium",
+      "variants": ["वरच्या जातीचा"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "दलित",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Offensive when used mockingly"
+    },
+    {
+      "word": "हरिजन",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Considered patronizing"
+    },
+    {
+      "word": "मनुस्मृती",
+      "severity": "high",
+      "variants": ["मनुवाद", "मनुवादी"],
+      "context": ["standalone"],
+      "notes": "Caste hierarchy justification"
+    },
+    {
+      "word": "वर्णव्यवस्था",
+      "severity": "medium",
+      "variants": ["वर्णाश्रम"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "शूद्र",
+      "severity": "high",
+      "variants": ["शूद्राचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "चांडाळ",
+      "severity": "critical",
+      "variants": ["चांडाळाचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "अधमजाती",
+      "severity": "critical",
+      "variants": ["अधम जातीचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "वस्ती",
+      "severity": "high",
+      "variants": ["वस्तीतला", "झोपडपट्टी"],
+      "context": ["directed"],
+      "notes": "Used to demean based on area"
+    },
+    {
+      "word": "भंगी",
+      "severity": "critical",
+      "variants": ["भंग्याचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "मेहतर",
+      "severity": "high",
+      "variants": ["मेहतराचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "कुळ",
+      "severity": "low",
+      "variants": ["कुळाचा"],
+      "context": ["standalone"],
+      "notes": "Context-dependent"
+    },
+    {
+      "word": "गोत्र",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "बाहेरचा",
+      "severity": "medium",
+      "variants": ["बाहेरची"],
+      "context": ["directed"],
+      "notes": "Exclusion based on caste"
+    },
+    {
+      "word": "पंचम",
+      "severity": "critical",
+      "variants": ["पंचमाचा"],
+      "context": ["directed"],
+      "notes": "Fifth caste reference"
+    },
+    {
+      "word": "अतिशूद्र",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "माळी",
+      "severity": "medium",
+      "variants": ["माळ्याचा"],
+      "context": ["directed"],
+      "notes": "Derogatory when used as insult"
+    },
+    {
+      "word": "धनगर",
+      "severity": "medium",
+      "variants": ["धनगराचा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "कुणबी",
+      "severity": "medium",
+      "variants": ["कुणबी माणूस"],
+      "context": ["directed"]
+    },
+    {
+      "word": "वंजारी",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    }
+  ]
+}

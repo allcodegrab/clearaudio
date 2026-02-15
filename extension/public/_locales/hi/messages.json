@@ -1,0 +1,213 @@
+{
+  "extensionName": {
+    "message": "शुद्ध वाणी",
+    "description": "The name of the extension in Hindi"
+  },
+  "extensionDescription": {
+    "message": "भारतीय परिवारों के लिए गोपनीयता-प्रथम ऑडियो सामग्री फ़िल्टर। अनुचित सामग्री को रीयल-टाइम में, ऑफ़लाइन फ़िल्टर करें।",
+    "description": "The description of the extension in Hindi"
+  },
+  "appTagline": {
+    "message": "शुद्ध वाणी",
+    "description": "The tagline of the extension"
+  },
+
+  "statusActive": {
+    "message": "सक्रिय",
+    "description": "Status when filter is active"
+  },
+  "statusInactive": {
+    "message": "निष्क्रिय",
+    "description": "Status when filter is inactive"
+  },
+  "statusInitializing": {
+    "message": "आरंभ हो रहा है...",
+    "description": "Status when extension is initializing"
+  },
+  "statusProcessing": {
+    "message": "प्रोसेसिंग",
+    "description": "Status when processing audio"
+  },
+  "statusError": {
+    "message": "त्रुटि",
+    "description": "Status when there's an error"
+  },
+
+  "toggleEnable": {
+    "message": "फ़िल्टर सक्षम करें",
+    "description": "Label for enable toggle"
+  },
+  "toggleDisable": {
+    "message": "फ़िल्टर अक्षम करें",
+    "description": "Label for disable toggle"
+  },
+
+  "filterModeStrict": {
+    "message": "सख्त",
+    "description": "Strict filter mode"
+  },
+  "filterModeModerate": {
+    "message": "मध्यम",
+    "description": "Moderate filter mode"
+  },
+  "filterModeLight": {
+    "message": "हल्का",
+    "description": "Light filter mode"
+  },
+
+  "filterActionMute": {
+    "message": "म्यूट",
+    "description": "Mute filter action"
+  },
+  "filterActionBeep": {
+    "message": "बीप",
+    "description": "Beep filter action"
+  },
+  "filterActionDuck": {
+    "message": "वॉल्यूम कम करें",
+    "description": "Volume duck filter action"
+  },
+
+  "categoryProfanity": {
+    "message": "अपशब्द",
+    "description": "Profanity category"
+  },
+  "categoryCasteism": {
+    "message": "जातिवाद",
+    "description": "Casteism category"
+  },
+  "categorySexism": {
+    "message": "लिंगवाद",
+    "description": "Sexism category"
+  },
+  "categoryCommunalism": {
+    "message": "सांप्रदायिकता",
+    "description": "Communalism category"
+  },
+  "categoryAggression": {
+    "message": "आक्रामकता",
+    "description": "Aggression category"
+  },
+
+  "languageEnglish": {
+    "message": "अंग्रेज़ी",
+    "description": "English language"
+  },
+  "languageHindi": {
+    "message": "हिंदी",
+    "description": "Hindi language"
+  },
+  "languageHinglish": {
+    "message": "हिंग्लिश",
+    "description": "Hinglish (Hindi in Roman script)"
+  },
+  "languageTamil": {
+    "message": "तमिल",
+    "description": "Tamil language"
+  },
+  "languageTelugu": {
+    "message": "तेलुगु",
+    "description": "Telugu language"
+  },
+  "languageBengali": {
+    "message": "बंगाली",
+    "description": "Bengali language"
+  },
+  "languageMarathi": {
+    "message": "मराठी",
+    "description": "Marathi language"
+  },
+
+  "settingsTitle": {
+    "message": "सेटिंग्स",
+    "description": "Settings page title"
+  },
+  "settingsGeneral": {
+    "message": "सामान्य",
+    "description": "General settings section"
+  },
+  "settingsLanguages": {
+    "message": "भाषाएँ",
+    "description": "Languages settings section"
+  },
+  "settingsCategories": {
+    "message": "श्रेणियाँ",
+    "description": "Categories settings section"
+  },
+  "settingsAdvanced": {
+    "message": "उन्नत",
+    "description": "Advanced settings section"
+  },
+  "settingsAbout": {
+    "message": "बारे में",
+    "description": "About section"
+  },
+
+  "statisticsTitle": {
+    "message": "आंकड़े",
+    "description": "Statistics section title"
+  },
+  "statisticsFiltered": {
+    "message": "फ़िल्टर किया गया",
+    "description": "Number of filtered items"
+  },
+  "statisticsDetected": {
+    "message": "पता लगाया गया",
+    "description": "Number of detected items"
+  },
+  "statisticsProcessed": {
+    "message": "प्रोसेस किया गया",
+    "description": "Amount of audio processed"
+  },
+
+  "buttonOpenSettings": {
+    "message": "सेटिंग्स खोलें",
+    "description": "Open settings button"
+  },
+  "buttonSave": {
+    "message": "सहेजें",
+    "description": "Save button"
+  },
+  "buttonCancel": {
+    "message": "रद्द करें",
+    "description": "Cancel button"
+  },
+  "buttonReset": {
+    "message": "डिफ़ॉल्ट पर रीसेट करें",
+    "description": "Reset button"
+  },
+
+  "errorGeneric": {
+    "message": "एक त्रुटि हुई। कृपया पुनः प्रयास करें।",
+    "description": "Generic error message"
+  },
+  "errorAudioCapture": {
+    "message": "ऑडियो कैप्चर करने में विफल। कृपया अनुमतियाँ जाँचें।",
+    "description": "Audio capture error"
+  },
+  "errorModelLoad": {
+    "message": "AI मॉडल लोड करने में विफल। कृपया अपना कनेक्शन जाँचें।",
+    "description": "Model loading error"
+  },
+  "errorPermissionDenied": {
+    "message": "अनुमति अस्वीकृत। कृपया आवश्यक अनुमतियाँ प्रदान करें।",
+    "description": "Permission denied error"
+  },
+
+  "onboardingWelcome": {
+    "message": "शुद्ध वाणी में आपका स्वागत है",
+    "description": "Onboarding welcome message"
+  },
+  "onboardingPrivacy": {
+    "message": "आपकी गोपनीयता हमारी प्राथमिकता है। सारी प्रोसेसिंग आपके डिवाइस पर होती है।",
+    "description": "Privacy message"
+  },
+  "onboardingSetup": {
+    "message": "आइए आपकी प्राथमिकताएँ सेट करें",
+    "description": "Setup prompt"
+  },
+  "onboardingComplete": {
+    "message": "आप तैयार हैं!",
+    "description": "Setup complete message"
+  }
+}

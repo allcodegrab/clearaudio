@@ -1,0 +1,279 @@
+{
+  "version": "1.0.0",
+  "language": "bn",
+  "category": "profanity",
+  "entries": [
+    {
+      "word": "মাগী",
+      "severity": "critical",
+      "variants": ["মাগি", "মাগীর"],
+      "context": ["directed"]
+    },
+    {
+      "word": "খানকি",
+      "severity": "critical",
+      "variants": ["খানকির বাচ্চা", "খানকীর"],
+      "context": ["directed"]
+    },
+    {
+      "word": "চুদি",
+      "severity": "critical",
+      "variants": ["চুদ", "চুদাচুদি"],
+      "context": ["directed"]
+    },
+    {
+      "word": "মাদারচোদ",
+      "severity": "critical",
+      "variants": ["মা চোদ", "মা চোদা"],
+      "context": ["directed"]
+    },
+    {
+      "word": "বোনচোদ",
+      "severity": "critical",
+      "variants": ["বোন চোদ", "বেন চোদ"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ভোদা",
+      "severity": "critical",
+      "variants": ["ভোদাই", "ভোদার"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "বাড়া",
+      "severity": "high",
+      "variants": ["বাড়ার"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "গুদ",
+      "severity": "critical",
+      "variants": ["গুদের"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "পোঁদ",
+      "severity": "high",
+      "variants": ["পোদ", "পুঁদ"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "হারামি",
+      "severity": "high",
+      "variants": ["হারামজাদা", "হারামী"],
+      "context": ["directed"]
+    },
+    {
+      "word": "শালা",
+      "severity": "medium",
+      "variants": ["শালার", "শালা পো"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "শুয়োরের বাচ্চা",
+      "severity": "high",
+      "variants": ["শুয়োর", "শুওর"],
+      "context": ["directed"]
+    },
+    {
+      "word": "কুত্তার বাচ্চা",
+      "severity": "high",
+      "variants": ["কুত্তা", "কুকুরের বাচ্চা"],
+      "context": ["directed"]
+    },
+    {
+      "word": "গাধা",
+      "severity": "medium",
+      "variants": ["গাধার", "গধা"],
+      "context": ["directed"]
+    },
+    {
+      "word": "বলদ",
+      "severity": "medium",
+      "variants": ["বলদের"],
+      "context": ["directed"]
+    },
+    {
+      "word": "চোর",
+      "severity": "medium",
+      "variants": ["চোরের বাচ্চা"],
+      "context": ["directed"]
+    },
+    {
+      "word": "বদমাশ",
+      "severity": "medium",
+      "variants": ["বদমাশী"],
+      "context": ["directed"]
+    },
+    {
+      "word": "বেজন্মা",
+      "severity": "high",
+      "variants": ["বেজন্মার"],
+      "context": ["directed"]
+    },
+    {
+      "word": "জারজ",
+      "severity": "high",
+      "variants": ["জারজ সন্তান"],
+      "context": ["directed"]
+    },
+    {
+      "word": "গাঁড়ু",
+      "severity": "high",
+      "variants": ["গাঁডু"],
+      "context": ["directed"]
+    },
+    {
+      "word": "বোকা",
+      "severity": "low",
+      "variants": ["বোকাচোদা"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "পাগল",
+      "severity": "low",
+      "variants": ["পাগলা", "পাগলামি"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "হতভাগা",
+      "severity": "medium",
+      "variants": ["হতভাগী"],
+      "context": ["directed"]
+    },
+    {
+      "word": "নরাধম",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "দুষ্ট",
+      "severity": "low",
+      "variants": ["দুষ্টু"],
+      "context": ["directed"]
+    },
+    {
+      "word": "চামার",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "নষ্ট",
+      "severity": "medium",
+      "variants": ["নষ্টা"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ছ্যাঁচড়া",
+      "severity": "medium",
+      "variants": ["ছ্যাচড়া"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ন্যাকা",
+      "severity": "low",
+      "variants": ["ন্যাকামি"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ফালতু",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "বেকুব",
+      "severity": "low",
+      "variants": ["বেকুফ"],
+      "context": ["directed"]
+    },
+    {
+      "word": "মূর্খ",
+      "severity": "low",
+      "variants": ["মূর্খতা"],
+      "context": ["directed"]
+    },
+    {
+      "word": "নোংরা",
+      "severity": "medium",
+      "variants": ["নোংরামি"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ঘাটে ঘাটে মার খা",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "মর",
+      "severity": "medium",
+      "variants": ["মরে যা", "মরগা"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ছাগল",
+      "severity": "medium",
+      "variants": ["ছাগলের বাচ্চা"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ভদ্রলোক",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Sarcastic when used mockingly"
+    },
+    {
+      "word": "লুচ্চা",
+      "severity": "medium",
+      "variants": ["লুচ্চামি"],
+      "context": ["directed"]
+    },
+    {
+      "word": "চোদনা",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "বাল",
+      "severity": "high",
+      "variants": ["বাল ছিড়"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "ল্যাঙট",
+      "severity": "medium",
+      "variants": ["ল্যাঙটা"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ভেজাল",
+      "severity": "low",
+      "variants": ["ভেজালবাজ"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ঠগ",
+      "severity": "medium",
+      "variants": ["ঠগবাজ"],
+      "context": ["directed"]
+    },
+    {
+      "word": "মতলববাজ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ন্যাড়া",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#6366F1', 'primaryTextColor': '#fff', 'lineColor': '#4F46E5'}}}%%
+
+flowchart LR
+    subgraph Stage1["Stage 1: Speech Recognition"]
+        Audio["🎤 Audio<br/>(2s chunk)"]
+        Whisper["🗣️ Whisper-tiny<br/>(WASM, 39MB)"]
+        Transcript["📝 Transcript +<br/>Timestamps"]
+    end
+
+    subgraph Stage2["Stage 2: Keyword Matching"]
+        AhoCorasick["🔤 Aho-Corasick<br/>Automaton"]
+        WordLists["📚 Word Lists<br/>(5,000+ terms)"]
+        Matches["🎯 Keyword<br/>Matches"]
+    end
+
+    subgraph Stage3["Stage 3: Context Classification"]
+        ContextWindow["📋 Context<br/>Window (±50 chars)"]
+        IndicBERT["🧠 IndicBERT<br/>(ONNX, 45MB)"]
+        OffensiveProb["📊 P(offensive)"]
+    end
+
+    subgraph Stage4["Stage 4: Tone Analysis"]
+        Features["🎵 Audio Features<br/>(MFCC, Pitch, Energy)"]
+        ToneModel["🔊 Tone Classifier<br/>(MLP, 2MB)"]
+        AggressionScore["😤 Aggression<br/>Score"]
+    end
+
+    subgraph Decision["Decision"]
+        Fusion["⚖️ Decision<br/>Fusion"]
+        Action["🔇 Filter<br/>Action"]
+    end
+
+    Audio --> Whisper --> Transcript
+    Transcript --> AhoCorasick
+    WordLists --> AhoCorasick
+    AhoCorasick --> Matches
+    Matches --> ContextWindow
+    ContextWindow --> IndicBERT --> OffensiveProb
+    Audio --> Features --> ToneModel --> AggressionScore
+    OffensiveProb --> Fusion
+    AggressionScore --> Fusion
+    Fusion --> Action
+
+    style Stage1 fill:#DBEAFE,stroke:#3B82F6
+    style Stage2 fill:#FEF3C7,stroke:#F59E0B
+    style Stage3 fill:#D1FAE5,stroke:#10B981
+    style Stage4 fill:#FCE7F3,stroke:#EC4899
+    style Decision fill:#E0E7FF,stroke:#6366F1

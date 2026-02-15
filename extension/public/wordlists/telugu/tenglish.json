@@ -1,0 +1,254 @@
+{
+  "version": "1.0.0",
+  "language": "te",
+  "category": "profanity",
+  "script": "roman",
+  "entries": [
+    {
+      "word": "lanja",
+      "severity": "critical",
+      "variants": ["lanjaa", "lanjaa koduku", "lanjakoduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dengu",
+      "severity": "critical",
+      "variants": ["dengey", "dengadam", "dengi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "puku",
+      "severity": "critical",
+      "variants": ["pooku", "pukulo"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "modda",
+      "severity": "high",
+      "variants": ["moddalu", "modha"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "gudda",
+      "severity": "high",
+      "variants": ["guddalo", "ghudda"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "lanja kodaka",
+      "severity": "critical",
+      "variants": ["lanjakodaka", "lanja koduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "donga",
+      "severity": "medium",
+      "variants": ["dongaa", "donga nakoduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "neekoduku",
+      "severity": "medium",
+      "variants": ["nee koduku", "ni koduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "vedhava",
+      "severity": "medium",
+      "variants": ["vedava", "vedhavalu", "vedhava"],
+      "context": ["directed"]
+    },
+    {
+      "word": "munda",
+      "severity": "critical",
+      "variants": ["mundaa", "munda koduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "daridram",
+      "severity": "medium",
+      "variants": ["daridrudi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gadida",
+      "severity": "medium",
+      "variants": ["gaadida", "gadidakoduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kukka",
+      "severity": "medium",
+      "variants": ["kukkaa", "kukka koduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pandi",
+      "severity": "medium",
+      "variants": ["pandhi", "pandi koduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bodi",
+      "severity": "medium",
+      "variants": ["bodhi", "bodi munda"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nakoduku",
+      "severity": "high",
+      "variants": ["naa koduku", "na koduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "po",
+      "severity": "low",
+      "variants": ["pora", "poy", "pode"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "kottu",
+      "severity": "medium",
+      "variants": ["kodatha", "kottestaa"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chavu",
+      "severity": "medium",
+      "variants": ["chavara", "chachipo", "chachipraa"],
+      "context": ["directed"]
+    },
+    {
+      "word": "edava",
+      "severity": "medium",
+      "variants": ["edavaa"],
+      "context": ["directed"]
+    },
+    {
+      "word": "goddu",
+      "severity": "medium",
+      "variants": ["goddu buddi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pichi",
+      "severity": "low",
+      "variants": ["pichivadu", "pichodu"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "tikka",
+      "severity": "medium",
+      "variants": ["tikkodu", "tikkavadu"],
+      "context": ["directed"]
+    },
+    {
+      "word": "neecham",
+      "severity": "medium",
+      "variants": ["neechudi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "harami",
+      "severity": "high",
+      "variants": ["haramkhor", "haraamee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "mala",
+      "severity": "critical",
+      "variants": ["malodu", "maladi"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "madiga",
+      "severity": "critical",
+      "variants": ["madigodu", "madigadi"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "chamar",
+      "severity": "critical",
+      "variants": ["chamarodu"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "antharani",
+      "severity": "high",
+      "variants": ["anthaaranivadu"],
+      "context": ["directed"],
+      "notes": "Untouchable slur"
+    },
+    {
+      "word": "neecha jathi",
+      "severity": "critical",
+      "variants": ["neechajathi", "neecha jaathi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "panchmudu",
+      "severity": "critical",
+      "variants": ["panchama jathi"],
+      "context": ["directed"],
+      "notes": "Fifth caste slur"
+    },
+    {
+      "word": "takkuva jathi",
+      "severity": "high",
+      "variants": ["takkuva kulam"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chandaludu",
+      "severity": "critical",
+      "variants": ["chandala"],
+      "context": ["directed"]
+    },
+    {
+      "word": "cheri",
+      "severity": "high",
+      "variants": ["cherivadu", "cherivaasam"],
+      "context": ["directed"],
+      "notes": "Slum/caste area slur"
+    },
+    {
+      "word": "erukala",
+      "severity": "high",
+      "variants": ["erukalodu"],
+      "context": ["directed"]
+    },
+    {
+      "word": "rascal",
+      "severity": "medium",
+      "variants": ["raskaal"],
+      "context": ["directed"]
+    },
+    {
+      "word": "mosagadu",
+      "severity": "medium",
+      "variants": ["mosagaadu"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nakka",
+      "severity": "medium",
+      "variants": ["nakkakoduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "paamu",
+      "severity": "medium",
+      "variants": ["paamukoduku"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chettha",
+      "severity": "low",
+      "variants": ["chetthavadu"],
+      "context": ["directed"]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+# Dependabot configuration for ShudhVaani
+# https://docs.github.com/en/code-security/dependabot/dependabot-version-updates
+
+version: 2
+
+updates:
+  # NPM dependencies
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Kolkata"
+
+    # Limit to 10 open PRs at a time
+    open-pull-requests-limit: 10
+
+    # Group minor and patch updates
+    groups:
+      # Development dependencies
+      dev-dependencies:
+        patterns:
+          - "@types/*"
+          - "eslint*"
+          - "prettier"
+          - "typescript"
+          - "vitest"
+          - "@vitest/*"
+          - "playwright"
+          - "@playwright/*"
+          - "husky"
+          - "lint-staged"
+          - "@commitlint/*"
+        update-types:
+          - "minor"
+          - "patch"
+
+      # Build tools
+      build-tools:
+        patterns:
+          - "vite"
+          - "@preact/*"
+          - "postcss"
+          - "autoprefixer"
+          - "tailwindcss"
+        update-types:
+          - "minor"
+          - "patch"
+
+    # Commit message format
+    commit-message:
+      prefix: "deps"
+      include: "scope"
+
+    # Labels for PRs
+    labels:
+      - "dependencies"
+      - "automated"
+
+    # Reviewers
+    reviewers:
+      - "shudhvaani/maintainers"
+
+    # Allow specific version updates
+    allow:
+      - dependency-type: "all"
+
+    # Ignore specific packages or versions
+    ignore:
+      # Don't update major versions automatically
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+
+  # GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Kolkata"
+
+    open-pull-requests-limit: 5
+
+    commit-message:
+      prefix: "ci"
+
+    labels:
+      - "ci"
+      - "dependencies"
+      - "automated"

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#4f46e5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="url(#gradient)"/>
+
+  <!-- Shield shape -->
+  <path d="M64 20 L100 35 L100 65 C100 85 85 100 64 110 C43 100 28 85 28 65 L28 35 Z"
+        fill="white" fill-opacity="0.95"/>
+
+  <!-- Sound wave icon inside shield -->
+  <g transform="translate(64, 62)">
+    <!-- Center speaker -->
+    <circle cx="0" cy="0" r="8" fill="#6366f1"/>
+
+    <!-- Sound waves -->
+    <path d="M12 -12 Q20 0 12 12"
+          fill="none" stroke="#6366f1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M20 -20 Q32 0 20 20"
+          fill="none" stroke="#6366f1" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    <path d="M28 -28 Q44 0 28 28"
+          fill="none" stroke="#6366f1" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+
+    <!-- Filter/block indicator (diagonal line) -->
+    <line x1="-25" y1="25" x2="25" y2="-25"
+          stroke="#ef4444" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

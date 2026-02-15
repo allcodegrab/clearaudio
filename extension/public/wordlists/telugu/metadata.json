@@ -1,0 +1,25 @@
+{
+  "language": {
+    "code": "te",
+    "name": "Telugu",
+    "nativeName": "తెలుగు",
+    "script": "Telugu",
+    "direction": "ltr"
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2026-02-14",
+  "contributors": ["ShudhVaani Team"],
+  "coverage": {
+    "profanity": "complete",
+    "casteism": "complete",
+    "sexism": "none",
+    "communalism": "none",
+    "aggression": "none"
+  },
+  "availableFiles": [
+    "profanity.json",
+    "casteism.json",
+    "tenglish.json"
+  ],
+  "notes": "Telugu word lists with native script and romanized (Tenglish) variants. Includes profanity and caste-based discrimination terms."
+}

@@ -1,0 +1,20 @@
+{
+  "language": {
+    "code": "hi",
+    "name": "Hindi",
+    "nativeName": "हिन्दी",
+    "script": "Devanagari",
+    "direction": "ltr"
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2024-01-15",
+  "contributors": ["ShudhVaani Team"],
+  "coverage": {
+    "profanity": "complete",
+    "casteism": "complete",
+    "sexism": "complete",
+    "communalism": "partial",
+    "aggression": "partial"
+  },
+  "notes": "Hindi word lists include both Devanagari script (native) and romanized Hinglish. Covers profanity, casteist slurs, sexist terms, and communal hate speech common in Indian contexts."
+}

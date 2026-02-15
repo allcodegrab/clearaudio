@@ -1,0 +1,2149 @@
+{
+  "version": "1.0.0",
+  "language": "en",
+  "category": "profanity",
+  "entries": [
+    {
+      "word": "fuck",
+      "severity": "high",
+      "variants": ["fck", "f*ck", "fuk", "phuck", "fuq", "fook", "feck"],
+      "context": ["standalone", "directed"],
+      "falsePositives": []
+    },
+    {
+      "word": "fucking",
+      "severity": "high",
+      "variants": ["fcking", "f*cking", "fuking", "fukking", "fooking"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "fucked",
+      "severity": "high",
+      "variants": ["fcked", "f*cked", "fuked"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "fucker",
+      "severity": "critical",
+      "variants": ["fcker", "f*cker", "fukker"],
+      "context": ["directed"]
+    },
+    {
+      "word": "motherfucker",
+      "severity": "critical",
+      "variants": ["mf", "mofo", "mfer", "mothafucka", "mudafuka", "muthafucka"],
+      "context": ["directed", "standalone"]
+    },
+    {
+      "word": "shit",
+      "severity": "medium",
+      "variants": ["sh1t", "sht", "s**t", "shyt", "shiit"],
+      "context": ["standalone", "casual"],
+      "falsePositives": ["shiitake"]
+    },
+    {
+      "word": "shitty",
+      "severity": "medium",
+      "variants": ["sh1tty", "shtty"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "bullshit",
+      "severity": "medium",
+      "variants": ["bs", "b.s.", "bull shit"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "ass",
+      "severity": "low",
+      "variants": ["a$$", "azz"],
+      "context": ["casual"],
+      "falsePositives": ["bass", "mass", "class", "pass", "grass", "glass", "assassin", "assist", "assume", "asset"]
+    },
+    {
+      "word": "asshole",
+      "severity": "high",
+      "variants": ["a$$hole", "a-hole", "arsehole", "azzhole"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bastard",
+      "severity": "medium",
+      "variants": ["bstard", "b*stard"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bitch",
+      "severity": "high",
+      "variants": ["b1tch", "b*tch", "biatch", "biotch", "beeyotch"],
+      "context": ["directed"],
+      "falsePositives": ["pitch", "witch", "ditch", "switch", "stitch"]
+    },
+    {
+      "word": "bitchy",
+      "severity": "medium",
+      "variants": ["b1tchy"],
+      "context": ["directed"]
+    },
+    {
+      "word": "son of a bitch",
+      "severity": "high",
+      "variants": ["sob", "s.o.b.", "sonofabitch"],
+      "context": ["directed"]
+    },
+    {
+      "word": "damn",
+      "severity": "low",
+      "variants": ["dmn", "d*mn", "dayum"],
+      "context": ["casual", "standalone"]
+    },
+    {
+      "word": "dammit",
+      "severity": "low",
+      "variants": ["damnit", "damit"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "goddamn",
+      "severity": "medium",
+      "variants": ["goddammit", "gd", "g-damn"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "hell",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "falsePositives": ["hello", "shell", "smell", "spell", "dwell", "swell"]
+    },
+    {
+      "word": "crap",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual", "standalone"]
+    },
+    {
+      "word": "piss",
+      "severity": "low",
+      "variants": ["p1ss"],
+      "context": ["casual"]
+    },
+    {
+      "word": "pissed",
+      "severity": "low",
+      "variants": ["p1ssed"],
+      "context": ["casual"]
+    },
+    {
+      "word": "piss off",
+      "severity": "medium",
+      "variants": ["pissoff"],
+      "context": ["directed"]
+    },
+    {
+      "word": "cock",
+      "severity": "medium",
+      "variants": ["c0ck"],
+      "context": ["standalone"],
+      "falsePositives": ["peacock", "cockroach", "cockatoo", "cocktail"]
+    },
+    {
+      "word": "cocksucker",
+      "severity": "critical",
+      "variants": ["c0cksucker", "cock sucker"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dick",
+      "severity": "medium",
+      "variants": ["d1ck", "d!ck"],
+      "context": ["standalone", "directed"],
+      "falsePositives": ["dickens", "dictionary"]
+    },
+    {
+      "word": "dickhead",
+      "severity": "high",
+      "variants": ["d1ckhead", "dick head"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pussy",
+      "severity": "high",
+      "variants": ["p*ssy", "pussie"],
+      "context": ["standalone", "directed"]
+    },
+    {
+      "word": "cunt",
+      "severity": "critical",
+      "variants": ["c*nt", "c**t", "kunt"],
+      "context": ["directed", "standalone"]
+    },
+    {
+      "word": "twat",
+      "severity": "high",
+      "variants": ["tw*t"],
+      "context": ["directed"]
+    },
+    {
+      "word": "whore",
+      "severity": "high",
+      "variants": ["wh*re", "h0r", "hore"],
+      "context": ["directed"]
+    },
+    {
+      "word": "slut",
+      "severity": "high",
+      "variants": ["sl*t", "s1ut"],
+      "context": ["directed"]
+    },
+    {
+      "word": "hoe",
+      "severity": "medium",
+      "variants": ["ho"],
+      "context": ["directed"],
+      "falsePositives": ["hoelawn", "hoedown"]
+    },
+    {
+      "word": "skank",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "douche",
+      "severity": "medium",
+      "variants": ["douch", "douchebag", "douche bag"],
+      "context": ["directed"]
+    },
+    {
+      "word": "wanker",
+      "severity": "medium",
+      "variants": ["w*nker"],
+      "context": ["directed"],
+      "regions": ["UK", "AU"]
+    },
+    {
+      "word": "tosser",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "regions": ["UK"]
+    },
+    {
+      "word": "bollocks",
+      "severity": "medium",
+      "variants": ["bollox", "bollix"],
+      "context": ["standalone"],
+      "regions": ["UK"]
+    },
+    {
+      "word": "bugger",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone", "directed"],
+      "regions": ["UK"]
+    },
+    {
+      "word": "bloody",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "regions": ["UK"]
+    },
+    {
+      "word": "wank",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "regions": ["UK"]
+    },
+    {
+      "word": "arse",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "regions": ["UK", "AU"]
+    },
+    {
+      "word": "git",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "regions": ["UK"],
+      "falsePositives": ["digit"]
+    },
+    {
+      "word": "prick",
+      "severity": "medium",
+      "variants": ["pr1ck"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jerk",
+      "severity": "low",
+      "variants": ["jrk"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "jerkoff",
+      "severity": "medium",
+      "variants": ["jerk off", "jerk-off"],
+      "context": ["directed"]
+    },
+    {
+      "word": "screw you",
+      "severity": "medium",
+      "variants": ["screw u"],
+      "context": ["directed"]
+    },
+    {
+      "word": "go to hell",
+      "severity": "medium",
+      "variants": ["goto hell"],
+      "context": ["directed"]
+    },
+    {
+      "word": "jackass",
+      "severity": "medium",
+      "variants": ["jack ass", "jack-ass"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dumbass",
+      "severity": "medium",
+      "variants": ["dumb ass", "dumb-ass", "dumba$$"],
+      "context": ["directed"]
+    },
+    {
+      "word": "smartass",
+      "severity": "low",
+      "variants": ["smart ass", "smart-ass"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "fatass",
+      "severity": "medium",
+      "variants": ["fat ass", "fat-ass"],
+      "context": ["directed"]
+    },
+    {
+      "word": "idiot",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "moron",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "imbecile",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "retard",
+      "severity": "high",
+      "variants": ["r*tard", "retrd"],
+      "context": ["directed"],
+      "notes": "Ableist slur"
+    },
+    {
+      "word": "retarded",
+      "severity": "high",
+      "variants": ["r*tarded"],
+      "context": ["standalone", "directed"],
+      "notes": "Ableist slur"
+    },
+    {
+      "word": "spastic",
+      "severity": "high",
+      "variants": ["spaz", "spazz"],
+      "context": ["directed"],
+      "notes": "Ableist slur",
+      "regions": ["UK"]
+    },
+    {
+      "word": "cripple",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ableist slur"
+    },
+    {
+      "word": "lame",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "notes": "Potentially ableist"
+    },
+    {
+      "word": "shut up",
+      "severity": "low",
+      "variants": ["shutup", "stfu"],
+      "context": ["directed"]
+    },
+    {
+      "word": "shut the fuck up",
+      "severity": "high",
+      "variants": ["stfu"],
+      "context": ["directed"]
+    },
+    {
+      "word": "scumbag",
+      "severity": "medium",
+      "variants": ["scum bag", "scum-bag"],
+      "context": ["directed"]
+    },
+    {
+      "word": "scum",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "loser",
+      "severity": "low",
+      "variants": ["looser"],
+      "context": ["directed"]
+    },
+    {
+      "word": "freak",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "pervert",
+      "severity": "medium",
+      "variants": ["perv"],
+      "context": ["directed"]
+    },
+    {
+      "word": "creep",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "sicko",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "psycho",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "nutjob",
+      "severity": "medium",
+      "variants": ["nut job", "nut-job"],
+      "context": ["directed"]
+    },
+    {
+      "word": "lunatic",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "crazy",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "notes": "Context dependent"
+    },
+    {
+      "word": "insane",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "notes": "Context dependent"
+    },
+    {
+      "word": "suck",
+      "severity": "low",
+      "variants": ["sux", "suks"],
+      "context": ["casual"]
+    },
+    {
+      "word": "sucks",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "blows",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "balls",
+      "severity": "low",
+      "variants": ["ballz"],
+      "context": ["casual"],
+      "falsePositives": ["basketball", "football", "baseball", "snowball"]
+    },
+    {
+      "word": "nuts",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "falsePositives": ["peanuts", "donuts", "coconuts"]
+    },
+    {
+      "word": "crotch",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "groin",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "boobs",
+      "severity": "low",
+      "variants": ["boob", "b00bs"],
+      "context": ["casual"]
+    },
+    {
+      "word": "tits",
+      "severity": "medium",
+      "variants": ["titties", "t1ts"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "nipple",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "horny",
+      "severity": "medium",
+      "variants": ["h0rny"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "boner",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "erection",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "orgasm",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "masturbate",
+      "severity": "medium",
+      "variants": ["masterbate", "masturbation"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "jizz",
+      "severity": "medium",
+      "variants": ["j1zz"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "cum",
+      "severity": "medium",
+      "variants": ["c*m"],
+      "context": ["standalone"],
+      "falsePositives": ["cumulative", "circumstance", "document"]
+    },
+    {
+      "word": "spunk",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "regions": ["UK"]
+    },
+    {
+      "word": "dildo",
+      "severity": "medium",
+      "variants": ["d1ldo"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "vibrator",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "porn",
+      "severity": "medium",
+      "variants": ["p0rn", "pr0n", "porno", "pornography"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "xxx",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "sexy",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "slept with",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "hooker",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed", "standalone"]
+    },
+    {
+      "word": "prostitute",
+      "severity": "medium",
+      "variants": ["hooker"],
+      "context": ["directed"]
+    },
+    {
+      "word": "pimp",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "stripper",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "tramp",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "regions": ["UK"]
+    },
+    {
+      "word": "trash",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "white trash",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "redneck",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "hick",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "hillbilly",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "cracker",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur"
+    },
+    {
+      "word": "honky",
+      "severity": "medium",
+      "variants": ["honkey"],
+      "context": ["directed"],
+      "notes": "Racial slur"
+    },
+    {
+      "word": "gringo",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "nazi",
+      "severity": "high",
+      "variants": ["n*zi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "fascist",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "commie",
+      "severity": "low",
+      "variants": ["communist"],
+      "context": ["directed"]
+    },
+    {
+      "word": "terrorist",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "kill yourself",
+      "severity": "critical",
+      "variants": ["kys", "kill urself"],
+      "context": ["directed"],
+      "notes": "Promotes self-harm"
+    },
+    {
+      "word": "go die",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "kill you",
+      "severity": "critical",
+      "variants": ["gonna kill you"],
+      "context": ["directed"]
+    },
+    {
+      "word": "murder",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "rape",
+      "severity": "critical",
+      "variants": ["r*pe"],
+      "context": ["standalone", "directed"]
+    },
+    {
+      "word": "molest",
+      "severity": "critical",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "pedophile",
+      "severity": "critical",
+      "variants": ["pedo", "paedophile", "paedo"],
+      "context": ["directed", "standalone"]
+    },
+    {
+      "word": "child molester",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "incest",
+      "severity": "high",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "necrophilia",
+      "severity": "critical",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "bestiality",
+      "severity": "critical",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "drug",
+      "severity": "low",
+      "variants": ["drugs"],
+      "context": ["casual"],
+      "falsePositives": ["drugstore"]
+    },
+    {
+      "word": "weed",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "falsePositives": ["seaweed"]
+    },
+    {
+      "word": "marijuana",
+      "severity": "low",
+      "variants": ["maryjane", "mary jane"],
+      "context": ["casual"]
+    },
+    {
+      "word": "cocaine",
+      "severity": "medium",
+      "variants": ["coke"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "heroin",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "falsePositives": ["heroine"]
+    },
+    {
+      "word": "meth",
+      "severity": "medium",
+      "variants": ["methamphetamine"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "crack",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "falsePositives": ["cracker", "cracking"]
+    },
+    {
+      "word": "ecstasy",
+      "severity": "medium",
+      "variants": ["mdma", "molly"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "lsd",
+      "severity": "medium",
+      "variants": ["acid"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "shrooms",
+      "severity": "low",
+      "variants": ["mushrooms"],
+      "context": ["casual"]
+    },
+    {
+      "word": "stoned",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "high",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "falsePositives": ["highway", "highlight"]
+    },
+    {
+      "word": "drunk",
+      "severity": "low",
+      "variants": ["drnk"],
+      "context": ["casual"]
+    },
+    {
+      "word": "wasted",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "hammered",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "trashed",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "smashed",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "plastered",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "bloody hell",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "regions": ["UK"]
+    },
+    {
+      "word": "for fuck's sake",
+      "severity": "high",
+      "variants": ["ffs", "for fucks sake"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "what the fuck",
+      "severity": "high",
+      "variants": ["wtf", "what the f*ck"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "what the hell",
+      "severity": "low",
+      "variants": ["wth"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "holy shit",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "holy crap",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "oh my god",
+      "severity": "low",
+      "variants": ["omg", "oh my gosh"],
+      "context": ["casual"]
+    },
+    {
+      "word": "jesus christ",
+      "severity": "low",
+      "variants": ["jesus"],
+      "context": ["casual"],
+      "notes": "Religious exclamation"
+    },
+    {
+      "word": "christ",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "notes": "Religious exclamation"
+    },
+    {
+      "word": "goddamnit",
+      "severity": "medium",
+      "variants": ["god damn it", "goddamit"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "fag",
+      "severity": "critical",
+      "variants": ["f*g", "fgt"],
+      "context": ["directed"],
+      "notes": "Homophobic slur"
+    },
+    {
+      "word": "faggot",
+      "severity": "critical",
+      "variants": ["f*ggot", "faggit"],
+      "context": ["directed"],
+      "notes": "Homophobic slur"
+    },
+    {
+      "word": "homo",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Homophobic slur"
+    },
+    {
+      "word": "queer",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed", "reclaimed"],
+      "notes": "Reclaimed by LGBTQ+ community but can be slur"
+    },
+    {
+      "word": "dyke",
+      "severity": "high",
+      "variants": ["d*ke"],
+      "context": ["directed", "reclaimed"],
+      "notes": "Homophobic slur"
+    },
+    {
+      "word": "lesbo",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Homophobic slur"
+    },
+    {
+      "word": "tranny",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Transphobic slur"
+    },
+    {
+      "word": "shemale",
+      "severity": "critical",
+      "variants": ["she-male"],
+      "context": ["directed"],
+      "notes": "Transphobic slur"
+    },
+    {
+      "word": "hermaphrodite",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Outdated and offensive term"
+    },
+    {
+      "word": "sissy",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "pansy",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "nancy",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "regions": ["UK"]
+    },
+    {
+      "word": "poof",
+      "severity": "high",
+      "variants": ["poofter"],
+      "context": ["directed"],
+      "regions": ["UK", "AU"],
+      "notes": "Homophobic slur"
+    },
+    {
+      "word": "batty boy",
+      "severity": "high",
+      "variants": ["batty man", "battyboy"],
+      "context": ["directed"],
+      "notes": "Homophobic slur"
+    },
+    {
+      "word": "negro",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur"
+    },
+    {
+      "word": "colored",
+      "severity": "high",
+      "variants": ["coloured"],
+      "context": ["directed"],
+      "notes": "Dated racial term"
+    },
+    {
+      "word": "wetback",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur against Latinos"
+    },
+    {
+      "word": "beaner",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur against Latinos"
+    },
+    {
+      "word": "spic",
+      "severity": "critical",
+      "variants": ["spick"],
+      "context": ["directed"],
+      "notes": "Racial slur against Latinos"
+    },
+    {
+      "word": "chink",
+      "severity": "critical",
+      "variants": ["ch1nk"],
+      "context": ["directed"],
+      "notes": "Racial slur against Asians"
+    },
+    {
+      "word": "gook",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur against Asians"
+    },
+    {
+      "word": "jap",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur against Japanese"
+    },
+    {
+      "word": "zipperhead",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur against Asians"
+    },
+    {
+      "word": "slant eye",
+      "severity": "critical",
+      "variants": ["slant-eye", "slanteye"],
+      "context": ["directed"],
+      "notes": "Racial slur against Asians"
+    },
+    {
+      "word": "towelhead",
+      "severity": "critical",
+      "variants": ["towel head"],
+      "context": ["directed"],
+      "notes": "Racial/religious slur"
+    },
+    {
+      "word": "raghead",
+      "severity": "critical",
+      "variants": ["rag head"],
+      "context": ["directed"],
+      "notes": "Racial/religious slur"
+    },
+    {
+      "word": "camel jockey",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur"
+    },
+    {
+      "word": "sand nigger",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Compound racial slur"
+    },
+    {
+      "word": "kike",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Anti-Semitic slur"
+    },
+    {
+      "word": "heeb",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Anti-Semitic slur"
+    },
+    {
+      "word": "yid",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Anti-Semitic slur"
+    },
+    {
+      "word": "gypsy",
+      "severity": "medium",
+      "variants": ["gipsy"],
+      "context": ["directed"],
+      "notes": "Ethnic slur against Roma"
+    },
+    {
+      "word": "pikey",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic slur",
+      "regions": ["UK"]
+    },
+    {
+      "word": "tinker",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic slur against Irish Travellers",
+      "regions": ["UK", "IE"]
+    },
+    {
+      "word": "mick",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic slur against Irish"
+    },
+    {
+      "word": "paddy",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic slur against Irish"
+    },
+    {
+      "word": "wop",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic slur against Italians"
+    },
+    {
+      "word": "dago",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic slur"
+    },
+    {
+      "word": "kraut",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic slur against Germans"
+    },
+    {
+      "word": "frog",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic slur against French",
+      "falsePositives": ["frogger", "froggy"]
+    },
+    {
+      "word": "limey",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic slur against British"
+    },
+    {
+      "word": "paki",
+      "severity": "critical",
+      "variants": ["p*ki"],
+      "context": ["directed"],
+      "notes": "Racial slur against South Asians",
+      "regions": ["UK"]
+    },
+    {
+      "word": "curry muncher",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur against South Asians"
+    },
+    {
+      "word": "dot head",
+      "severity": "critical",
+      "variants": ["dothead"],
+      "context": ["directed"],
+      "notes": "Racial slur against South Asians"
+    },
+    {
+      "word": "abo",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur against Aboriginal Australians",
+      "regions": ["AU"]
+    },
+    {
+      "word": "coon",
+      "severity": "critical",
+      "variants": ["c**n"],
+      "context": ["directed"],
+      "notes": "Racial slur"
+    },
+    {
+      "word": "jungle bunny",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur"
+    },
+    {
+      "word": "porch monkey",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur"
+    },
+    {
+      "word": "darkie",
+      "severity": "critical",
+      "variants": ["darky"],
+      "context": ["directed"],
+      "notes": "Racial slur"
+    },
+    {
+      "word": "tar baby",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial slur"
+    },
+    {
+      "word": "uncle tom",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial epithet"
+    },
+    {
+      "word": "oreo",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial epithet"
+    },
+    {
+      "word": "coconut",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial epithet"
+    },
+    {
+      "word": "banana",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racial epithet against Asians"
+    },
+    {
+      "word": "halfbreed",
+      "severity": "high",
+      "variants": ["half breed", "half-breed"],
+      "context": ["directed"],
+      "notes": "Offensive term for mixed race"
+    },
+    {
+      "word": "mongrel",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "mutt",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "savage",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Offensive when used racially"
+    },
+    {
+      "word": "primitive",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Offensive when used racially"
+    },
+    {
+      "word": "uncivilized",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "barbarian",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "cuck",
+      "severity": "medium",
+      "variants": ["cuckold"],
+      "context": ["directed"]
+    },
+    {
+      "word": "simp",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "incel",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "beta",
+      "severity": "low",
+      "variants": ["beta male"],
+      "context": ["directed"]
+    },
+    {
+      "word": "virgin",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "neckbeard",
+      "severity": "low",
+      "variants": ["neck beard"],
+      "context": ["directed"]
+    },
+    {
+      "word": "femoid",
+      "severity": "medium",
+      "variants": ["foid"],
+      "context": ["directed"],
+      "notes": "Misogynistic term"
+    },
+    {
+      "word": "roastie",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Misogynistic term"
+    },
+    {
+      "word": "thot",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory term for women"
+    },
+    {
+      "word": "gold digger",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "karen",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Modern pejorative"
+    },
+    {
+      "word": "boomer",
+      "severity": "low",
+      "variants": ["ok boomer"],
+      "context": ["directed", "casual"],
+      "notes": "Generational term"
+    },
+    {
+      "word": "snowflake",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "libtard",
+      "severity": "medium",
+      "variants": ["lib tard"],
+      "context": ["directed"]
+    },
+    {
+      "word": "trumptard",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "sheeple",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "bootlicker",
+      "severity": "medium",
+      "variants": ["boot licker"],
+      "context": ["directed"]
+    },
+    {
+      "word": "sellout",
+      "severity": "low",
+      "variants": ["sell out", "sell-out"],
+      "context": ["directed"]
+    },
+    {
+      "word": "shill",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "troll",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "hater",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "poser",
+      "severity": "low",
+      "variants": ["poseur"],
+      "context": ["directed"]
+    },
+    {
+      "word": "fake",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "fraud",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "liar",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "cheater",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "thief",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "criminal",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "thug",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "gangster",
+      "severity": "low",
+      "variants": ["gangsta"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "pig",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "falsePositives": ["guinea pig"]
+    },
+    {
+      "word": "cow",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "dog",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "snake",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "rat",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "worm",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "parasite",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "vermin",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "cockroach",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "insect",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "filth",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "garbage",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "worthless",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "useless",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "pathetic",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "disgusting",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "gross",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "nasty",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "ugly",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "fat",
+      "severity": "low",
+      "variants": ["fatty", "fatso"],
+      "context": ["directed"]
+    },
+    {
+      "word": "skinny",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "midget",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ableist slur"
+    },
+    {
+      "word": "dwarf",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Can be offensive"
+    },
+    {
+      "word": "gimp",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ableist slur"
+    },
+    {
+      "word": "invalid",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Outdated ableist term"
+    },
+    {
+      "word": "handicapped",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Outdated term"
+    },
+    {
+      "word": "deaf",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Offensive when used as insult"
+    },
+    {
+      "word": "blind",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"],
+      "notes": "Offensive when used as insult"
+    },
+    {
+      "word": "dumb",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "stupid",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "ignorant",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "brainless",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "braindead",
+      "severity": "medium",
+      "variants": ["brain dead", "brain-dead"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dimwit",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "nitwit",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "halfwit",
+      "severity": "low",
+      "variants": ["half wit", "half-wit"],
+      "context": ["directed"]
+    },
+    {
+      "word": "numbskull",
+      "severity": "low",
+      "variants": ["numskull"],
+      "context": ["directed"]
+    },
+    {
+      "word": "blockhead",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "bonehead",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "airhead",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "meathead",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "butthead",
+      "severity": "low",
+      "variants": ["butt head", "butt-head"],
+      "context": ["directed"]
+    },
+    {
+      "word": "buttface",
+      "severity": "low",
+      "variants": ["butt face"],
+      "context": ["directed"]
+    },
+    {
+      "word": "buttmunch",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "butthole",
+      "severity": "medium",
+      "variants": ["butt hole"],
+      "context": ["standalone", "directed"]
+    },
+    {
+      "word": "butt",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "fart",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "poop",
+      "severity": "low",
+      "variants": ["poo"],
+      "context": ["casual"]
+    },
+    {
+      "word": "turd",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual", "directed"]
+    },
+    {
+      "word": "caca",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "pee",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "weewee",
+      "severity": "low",
+      "variants": ["wee wee"],
+      "context": ["casual"]
+    },
+    {
+      "word": "pecker",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "wiener",
+      "severity": "low",
+      "variants": ["weiner"],
+      "context": ["casual"]
+    },
+    {
+      "word": "schlong",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "wang",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "dong",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "falsePositives": ["dingdong"]
+    },
+    {
+      "word": "johnson",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "member",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "falsePositives": ["membership"]
+    },
+    {
+      "word": "phallus",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "vagina",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "vajayjay",
+      "severity": "low",
+      "variants": ["vajay", "vayjay"],
+      "context": ["casual"]
+    },
+    {
+      "word": "coochie",
+      "severity": "medium",
+      "variants": ["cooch"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "snatch",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "muff",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "beaver",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "clam",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "camel toe",
+      "severity": "medium",
+      "variants": ["cameltoe"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "moose knuckle",
+      "severity": "medium",
+      "variants": ["mooseknuckle"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "queef",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "douche",
+      "severity": "medium",
+      "variants": ["douche bag", "douchebag"],
+      "context": ["directed"]
+    },
+    {
+      "word": "sleazebag",
+      "severity": "medium",
+      "variants": ["sleaze bag", "sleaze"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dirtbag",
+      "severity": "medium",
+      "variants": ["dirt bag"],
+      "context": ["directed"]
+    },
+    {
+      "word": "lowlife",
+      "severity": "medium",
+      "variants": ["low life", "low-life"],
+      "context": ["directed"]
+    },
+    {
+      "word": "scoundrel",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "villain",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "wretch",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "vile",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "despicable",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "deplorable",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "abhorrent",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "repugnant",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "revolting",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "repulsive",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "abomination",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "monstrosity",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "monster",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "beast",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "animal",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ape",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racist when directed at Black people"
+    },
+    {
+      "word": "monkey",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racist when directed at Black people"
+    },
+    {
+      "word": "gorilla",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Racist when directed at Black people"
+    },
+    {
+      "word": "subhuman",
+      "severity": "high",
+      "variants": ["sub human", "sub-human"],
+      "context": ["directed"]
+    }
+  ]
+}

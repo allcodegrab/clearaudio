@@ -1,0 +1,213 @@
+{
+  "extensionName": {
+    "message": "ClearAudio",
+    "description": "The name of the extension"
+  },
+  "extensionDescription": {
+    "message": "Privacy-first audio content filter for families. Filter inappropriate content in real-time, offline, with multilingual support.",
+    "description": "The description of the extension"
+  },
+  "appTagline": {
+    "message": "Clean Audio for Everyone",
+    "description": "The tagline of the extension"
+  },
+
+  "statusActive": {
+    "message": "Active",
+    "description": "Status when filter is active"
+  },
+  "statusInactive": {
+    "message": "Inactive",
+    "description": "Status when filter is inactive"
+  },
+  "statusInitializing": {
+    "message": "Initializing...",
+    "description": "Status when extension is initializing"
+  },
+  "statusProcessing": {
+    "message": "Processing",
+    "description": "Status when processing audio"
+  },
+  "statusError": {
+    "message": "Error",
+    "description": "Status when there's an error"
+  },
+
+  "toggleEnable": {
+    "message": "Enable Filter",
+    "description": "Label for enable toggle"
+  },
+  "toggleDisable": {
+    "message": "Disable Filter",
+    "description": "Label for disable toggle"
+  },
+
+  "filterModeStrict": {
+    "message": "Strict",
+    "description": "Strict filter mode"
+  },
+  "filterModeModerate": {
+    "message": "Moderate",
+    "description": "Moderate filter mode"
+  },
+  "filterModeLight": {
+    "message": "Light",
+    "description": "Light filter mode"
+  },
+
+  "filterActionMute": {
+    "message": "Mute",
+    "description": "Mute filter action"
+  },
+  "filterActionBeep": {
+    "message": "Beep",
+    "description": "Beep filter action"
+  },
+  "filterActionDuck": {
+    "message": "Lower Volume",
+    "description": "Volume duck filter action"
+  },
+
+  "categoryProfanity": {
+    "message": "Profanity",
+    "description": "Profanity category"
+  },
+  "categoryCasteism": {
+    "message": "Casteism",
+    "description": "Casteism category"
+  },
+  "categorySexism": {
+    "message": "Sexism",
+    "description": "Sexism category"
+  },
+  "categoryCommunalism": {
+    "message": "Communalism",
+    "description": "Communalism category"
+  },
+  "categoryAggression": {
+    "message": "Aggression",
+    "description": "Aggression category"
+  },
+
+  "languageEnglish": {
+    "message": "English",
+    "description": "English language"
+  },
+  "languageHindi": {
+    "message": "Hindi",
+    "description": "Hindi language"
+  },
+  "languageHinglish": {
+    "message": "Hinglish",
+    "description": "Hinglish (Hindi in Roman script)"
+  },
+  "languageTamil": {
+    "message": "Tamil",
+    "description": "Tamil language"
+  },
+  "languageTelugu": {
+    "message": "Telugu",
+    "description": "Telugu language"
+  },
+  "languageBengali": {
+    "message": "Bengali",
+    "description": "Bengali language"
+  },
+  "languageMarathi": {
+    "message": "Marathi",
+    "description": "Marathi language"
+  },
+
+  "settingsTitle": {
+    "message": "Settings",
+    "description": "Settings page title"
+  },
+  "settingsGeneral": {
+    "message": "General",
+    "description": "General settings section"
+  },
+  "settingsLanguages": {
+    "message": "Languages",
+    "description": "Languages settings section"
+  },
+  "settingsCategories": {
+    "message": "Categories",
+    "description": "Categories settings section"
+  },
+  "settingsAdvanced": {
+    "message": "Advanced",
+    "description": "Advanced settings section"
+  },
+  "settingsAbout": {
+    "message": "About",
+    "description": "About section"
+  },
+
+  "statisticsTitle": {
+    "message": "Statistics",
+    "description": "Statistics section title"
+  },
+  "statisticsFiltered": {
+    "message": "Filtered",
+    "description": "Number of filtered items"
+  },
+  "statisticsDetected": {
+    "message": "Detected",
+    "description": "Number of detected items"
+  },
+  "statisticsProcessed": {
+    "message": "Processed",
+    "description": "Amount of audio processed"
+  },
+
+  "buttonOpenSettings": {
+    "message": "Open Settings",
+    "description": "Open settings button"
+  },
+  "buttonSave": {
+    "message": "Save",
+    "description": "Save button"
+  },
+  "buttonCancel": {
+    "message": "Cancel",
+    "description": "Cancel button"
+  },
+  "buttonReset": {
+    "message": "Reset to Defaults",
+    "description": "Reset button"
+  },
+
+  "errorGeneric": {
+    "message": "An error occurred. Please try again.",
+    "description": "Generic error message"
+  },
+  "errorAudioCapture": {
+    "message": "Failed to capture audio. Please check permissions.",
+    "description": "Audio capture error"
+  },
+  "errorModelLoad": {
+    "message": "Failed to load AI model. Please check your connection.",
+    "description": "Model loading error"
+  },
+  "errorPermissionDenied": {
+    "message": "Permission denied. Please grant the required permissions.",
+    "description": "Permission denied error"
+  },
+
+  "onboardingWelcome": {
+    "message": "Welcome to ClearAudio",
+    "description": "Onboarding welcome message"
+  },
+  "onboardingPrivacy": {
+    "message": "Your privacy is our priority. All processing happens on your device.",
+    "description": "Privacy message"
+  },
+  "onboardingSetup": {
+    "message": "Let's set up your preferences",
+    "description": "Setup prompt"
+  },
+  "onboardingComplete": {
+    "message": "You're all set!",
+    "description": "Setup complete message"
+  }
+}

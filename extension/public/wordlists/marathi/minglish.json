@@ -1,0 +1,252 @@
+{
+  "version": "1.0.0",
+  "language": "mr",
+  "category": "profanity",
+  "script": "roman",
+  "entries": [
+    {
+      "word": "bhadwa",
+      "severity": "critical",
+      "variants": ["bhadwi", "bhadwya", "bhadwa"],
+      "context": ["directed"]
+    },
+    {
+      "word": "rand",
+      "severity": "critical",
+      "variants": ["randichya", "randecha", "raand"],
+      "context": ["directed"]
+    },
+    {
+      "word": "zavadi",
+      "severity": "critical",
+      "variants": ["zavadya", "zav", "jhavadi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "aaizavadya",
+      "severity": "critical",
+      "variants": ["aai chya zavadya", "aaichya zavadya"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chut",
+      "severity": "critical",
+      "variants": ["chutiya", "chooth"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "lavda",
+      "severity": "high",
+      "variants": ["lavdya", "lavde"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "gand",
+      "severity": "high",
+      "variants": ["gandu", "gandit", "gaand"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "madarchod",
+      "severity": "critical",
+      "variants": ["mc", "mayala zavla", "aila zavla"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bahinchod",
+      "severity": "critical",
+      "variants": ["bc", "bahinila zavla"],
+      "context": ["directed"]
+    },
+    {
+      "word": "harami",
+      "severity": "high",
+      "variants": ["haramkhor", "haramjada", "haraamee"],
+      "context": ["directed"]
+    },
+    {
+      "word": "sala",
+      "severity": "medium",
+      "variants": ["salya", "salam", "saala"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "kutrya",
+      "severity": "medium",
+      "variants": ["kutryachya", "kutra"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gadhav",
+      "severity": "medium",
+      "variants": ["gadhava", "gadhavachya", "gadav"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dukkar",
+      "severity": "medium",
+      "variants": ["dukkarachya"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bail",
+      "severity": "medium",
+      "variants": ["baila", "bailoba"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bavlat",
+      "severity": "low",
+      "variants": ["bavlya"],
+      "context": ["directed"]
+    },
+    {
+      "word": "murkh",
+      "severity": "low",
+      "variants": ["murkha", "moorkh"],
+      "context": ["directed"]
+    },
+    {
+      "word": "veda",
+      "severity": "low",
+      "variants": ["vedi", "vedya"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "pagal",
+      "severity": "low",
+      "variants": ["pagalkhana"],
+      "context": ["directed"]
+    },
+    {
+      "word": "nalayak",
+      "severity": "medium",
+      "variants": ["nalayaka"],
+      "context": ["directed"]
+    },
+    {
+      "word": "kamina",
+      "severity": "medium",
+      "variants": ["kamine", "kamini"],
+      "context": ["directed"]
+    },
+    {
+      "word": "besharam",
+      "severity": "medium",
+      "variants": ["besharama"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ghan",
+      "severity": "low",
+      "variants": ["ghanerda"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "chor",
+      "severity": "medium",
+      "variants": ["chorachya"],
+      "context": ["directed"]
+    },
+    {
+      "word": "labad",
+      "severity": "medium",
+      "variants": ["labada"],
+      "context": ["directed"]
+    },
+    {
+      "word": "mar",
+      "severity": "medium",
+      "variants": ["mar ja", "melya"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bakwas",
+      "severity": "low",
+      "variants": ["bakwaas"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "faltu",
+      "severity": "low",
+      "variants": ["faltugiri", "faaltu"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "badmash",
+      "severity": "medium",
+      "variants": ["badmashi"],
+      "context": ["directed"]
+    },
+    {
+      "word": "gunda",
+      "severity": "medium",
+      "variants": ["gundagiri"],
+      "context": ["directed"]
+    },
+    {
+      "word": "chambar",
+      "severity": "critical",
+      "variants": ["chambarancha", "chamar"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "mahar",
+      "severity": "critical",
+      "variants": ["maharacha"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "mang",
+      "severity": "critical",
+      "variants": ["mangacha"],
+      "context": ["directed"],
+      "notes": "Caste slur"
+    },
+    {
+      "word": "neech jat",
+      "severity": "critical",
+      "variants": ["neech jaticha", "niche jat"],
+      "context": ["directed"]
+    },
+    {
+      "word": "asprushya",
+      "severity": "high",
+      "variants": ["asprushyata"],
+      "context": ["directed"],
+      "notes": "Untouchability"
+    },
+    {
+      "word": "chandal",
+      "severity": "critical",
+      "variants": ["chandalacha"],
+      "context": ["directed"]
+    },
+    {
+      "word": "dhobi",
+      "severity": "medium",
+      "variants": ["dhor"],
+      "context": ["directed"]
+    },
+    {
+      "word": "tapori",
+      "severity": "medium",
+      "variants": ["taporigiri"],
+      "context": ["directed"]
+    },
+    {
+      "word": "lafanga",
+      "severity": "medium",
+      "variants": ["lafangagiri"],
+      "context": ["directed"]
+    },
+    {
+      "word": "bhikari",
+      "severity": "medium",
+      "variants": ["bhikarya"],
+      "context": ["directed"]
+    }
+  ]
+}

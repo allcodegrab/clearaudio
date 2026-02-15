@@ -1,0 +1,568 @@
+{
+  "version": "1.0.0",
+  "language": "hi",
+  "category": "casteism",
+  "entries": [
+    {
+      "word": "चमार",
+      "severity": "critical",
+      "variants": ["चमारा", "चमारी", "चम्मार"],
+      "context": ["directed"],
+      "notes": "Caste-based slur against Dalits"
+    },
+    {
+      "word": "भंगी",
+      "severity": "critical",
+      "variants": ["भंगन", "भंगिन"],
+      "context": ["directed"],
+      "notes": "Caste-based slur"
+    },
+    {
+      "word": "चूहड़ा",
+      "severity": "critical",
+      "variants": ["चूहड़े", "चूहड़ी"],
+      "context": ["directed"],
+      "notes": "Caste-based slur"
+    },
+    {
+      "word": "डोम",
+      "severity": "high",
+      "variants": ["डोमिन", "डुमना"],
+      "context": ["directed"],
+      "notes": "Caste-based slur"
+    },
+    {
+      "word": "अछूत",
+      "severity": "critical",
+      "variants": ["अछूता"],
+      "context": ["directed"],
+      "notes": "Untouchable - derogatory term"
+    },
+    {
+      "word": "नीच जात",
+      "severity": "critical",
+      "variants": ["नीची जात", "नीच जाती"],
+      "context": ["directed"],
+      "notes": "Casteist slur"
+    },
+    {
+      "word": "छोटी जात",
+      "severity": "high",
+      "variants": ["छोटी जाती"],
+      "context": ["directed"],
+      "notes": "Casteist term"
+    },
+    {
+      "word": "जाति का",
+      "severity": "medium",
+      "variants": ["जाति की", "जात का"],
+      "context": ["directed"],
+      "notes": "Context dependent casteist reference"
+    },
+    {
+      "word": "शूद्र",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Caste-based slur when used derogatorily"
+    },
+    {
+      "word": "दलित",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Neutral/reclaimed but can be used offensively"
+    },
+    {
+      "word": "हरिजन",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Outdated term, can be considered patronizing"
+    },
+    {
+      "word": "जाट",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Offensive only when used derogatorily",
+      "falsePositives": ["जाटव"]
+    },
+    {
+      "word": "बनिया",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Offensive when used as slur"
+    },
+    {
+      "word": "पंडित",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Can be sarcastic/derogatory"
+    },
+    {
+      "word": "ठाकुर",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Can be used mockingly"
+    },
+    {
+      "word": "धोबी",
+      "severity": "medium",
+      "variants": ["धोबन"],
+      "context": ["directed"],
+      "notes": "Occupational caste slur"
+    },
+    {
+      "word": "नाई",
+      "severity": "medium",
+      "variants": ["नाईन"],
+      "context": ["directed"],
+      "notes": "Occupational caste slur"
+    },
+    {
+      "word": "तेली",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Occupational caste slur"
+    },
+    {
+      "word": "कुम्हार",
+      "severity": "medium",
+      "variants": ["कुम्हारन"],
+      "context": ["directed"],
+      "notes": "Occupational caste slur"
+    },
+    {
+      "word": "लोहार",
+      "severity": "low",
+      "variants": ["लुहार"],
+      "context": ["directed"],
+      "notes": "Occupational caste reference"
+    },
+    {
+      "word": "मोची",
+      "severity": "high",
+      "variants": ["मोचिन"],
+      "context": ["directed"],
+      "notes": "Occupational caste slur"
+    },
+    {
+      "word": "मेहतर",
+      "severity": "critical",
+      "variants": ["मेहतरानी"],
+      "context": ["directed"],
+      "notes": "Caste-based slur for sanitation workers"
+    },
+    {
+      "word": "जमादार",
+      "severity": "medium",
+      "variants": ["जमादारन"],
+      "context": ["directed"],
+      "notes": "Can be casteist when used derogatorily"
+    },
+    {
+      "word": "सफाई वाला",
+      "severity": "low",
+      "variants": ["सफाई वाली"],
+      "context": ["directed"],
+      "notes": "Can be derogatory in context"
+    },
+    {
+      "word": "ऊंची जात",
+      "severity": "medium",
+      "variants": ["ऊंची जाती"],
+      "context": ["standalone"],
+      "notes": "Promotes caste hierarchy"
+    },
+    {
+      "word": "जात पात",
+      "severity": "low",
+      "variants": ["जाति पाति"],
+      "context": ["standalone"],
+      "notes": "Caste-related discussion"
+    },
+    {
+      "word": "वर्ण",
+      "severity": "low",
+      "variants": ["वर्ण व्यवस्था"],
+      "context": ["standalone"],
+      "notes": "Caste system reference"
+    },
+    {
+      "word": "असुर",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Used as ethnic slur against tribals"
+    },
+    {
+      "word": "आदिवासी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Neutral but can be derogatory"
+    },
+    {
+      "word": "जंगली",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory for tribals"
+    },
+    {
+      "word": "बंजारा",
+      "severity": "medium",
+      "variants": ["बंजारन"],
+      "context": ["directed"],
+      "notes": "Can be used offensively"
+    },
+    {
+      "word": "गद्दी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ethnic reference"
+    },
+    {
+      "word": "खानाबदोश",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory for nomads"
+    },
+    {
+      "word": "भिखमंगा",
+      "severity": "medium",
+      "variants": ["भिखमंगी"],
+      "context": ["directed"],
+      "notes": "Often caste-targeted"
+    },
+    {
+      "word": "कंजर",
+      "severity": "critical",
+      "variants": ["कंजरी"],
+      "context": ["directed"],
+      "notes": "Ethnic/caste slur"
+    },
+    {
+      "word": "नट",
+      "severity": "medium",
+      "variants": ["नटिन", "नटनी"],
+      "context": ["directed"],
+      "notes": "Caste-based slur"
+    },
+    {
+      "word": "बेड़िया",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Caste-based slur"
+    },
+    {
+      "word": "सांसी",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory for community"
+    },
+    {
+      "word": "पासी",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Caste reference, can be offensive"
+    },
+    {
+      "word": "मुसहर",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Caste-based slur"
+    },
+    {
+      "word": "वाल्मीकि",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Neutral community name"
+    },
+    {
+      "word": "खटीक",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Occupational caste slur"
+    },
+    {
+      "word": "रैगर",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Caste reference"
+    },
+    {
+      "word": "जाटव",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Community name, context dependent"
+    },
+    {
+      "word": "कोली",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Occupational caste reference"
+    },
+    {
+      "word": "मल्लाह",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Occupational reference"
+    },
+    {
+      "word": "कहार",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Occupational caste reference"
+    },
+    {
+      "word": "दुसाध",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Caste reference"
+    },
+    {
+      "word": "चांडाल",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Severe caste-based slur"
+    },
+    {
+      "word": "म्लेच्छ",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory term"
+    },
+    {
+      "word": "अंत्यज",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Archaic casteist term"
+    },
+    {
+      "word": "पतित",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Fallen caste reference"
+    },
+    {
+      "word": "अस्पृश्य",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Untouchable - severe slur"
+    },
+    {
+      "word": "जाति बाहर",
+      "severity": "high",
+      "variants": ["जाति से बाहर"],
+      "context": ["directed"],
+      "notes": "Outcaste reference"
+    },
+    {
+      "word": "जातिच्युत",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Caste-expelled reference"
+    },
+    {
+      "word": "भ्रष्ट जाति",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Corrupted caste slur"
+    },
+    {
+      "word": "मिश्रित जाति",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Mixed caste - can be derogatory"
+    },
+    {
+      "word": "वर्णसंकर",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Mixed caste slur"
+    },
+    {
+      "word": "निम्न वर्ग",
+      "severity": "medium",
+      "variants": ["निम्न वर्गीय"],
+      "context": ["directed"],
+      "notes": "Lower class - often casteist"
+    },
+    {
+      "word": "गंदी जाति",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Filthy caste - severe slur"
+    },
+    {
+      "word": "जातिवाद",
+      "severity": "low",
+      "variants": ["जातिवादी"],
+      "context": ["standalone"],
+      "notes": "Casteism - reference term"
+    },
+    {
+      "word": "आरक्षण वाले",
+      "severity": "medium",
+      "variants": ["कोटे वाले"],
+      "context": ["directed"],
+      "notes": "Reservation holders - derogatory usage"
+    },
+    {
+      "word": "चमचे",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Used against Dalits derogatorily"
+    },
+    {
+      "word": "जूते चाटने वाले",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Boot-lickers - caste targeted"
+    },
+    {
+      "word": "गुलाम",
+      "severity": "medium",
+      "variants": ["गुलामी"],
+      "context": ["directed"],
+      "notes": "Slave - often caste-targeted"
+    },
+    {
+      "word": "सेवक जाति",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Servant caste - derogatory"
+    },
+    {
+      "word": "काम वाले",
+      "severity": "low",
+      "variants": ["काम वाली"],
+      "context": ["directed"],
+      "notes": "Worker - can be casteist"
+    },
+    {
+      "word": "नौकर जाति",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Servant caste slur"
+    },
+    {
+      "word": "दास जाति",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Slave caste slur"
+    },
+    {
+      "word": "मरणा",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Death-worker caste slur"
+    },
+    {
+      "word": "श्मशान वाले",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Crematorium workers - derogatory"
+    },
+    {
+      "word": "अपवित्र",
+      "severity": "medium",
+      "variants": ["अशुद्ध"],
+      "context": ["directed"],
+      "notes": "Impure - casteist usage"
+    },
+    {
+      "word": "मैला",
+      "severity": "medium",
+      "variants": ["मैली"],
+      "context": ["directed"],
+      "notes": "Dirty - caste-targeted"
+    },
+    {
+      "word": "जूठा",
+      "severity": "medium",
+      "variants": ["जूठी"],
+      "context": ["directed"],
+      "notes": "Polluted - casteist concept"
+    },
+    {
+      "word": "छुआछूत",
+      "severity": "high",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Untouchability practice"
+    },
+    {
+      "word": "दूर रह",
+      "severity": "medium",
+      "variants": ["दूर रहो"],
+      "context": ["directed"],
+      "notes": "Stay away - caste discrimination"
+    },
+    {
+      "word": "मत छू",
+      "severity": "high",
+      "variants": ["छूना मत"],
+      "context": ["directed"],
+      "notes": "Don't touch - untouchability"
+    },
+    {
+      "word": "अलग रह",
+      "severity": "medium",
+      "variants": ["अलग बैठो"],
+      "context": ["directed"],
+      "notes": "Stay separate - caste segregation"
+    },
+    {
+      "word": "बाहर खाओ",
+      "severity": "medium",
+      "variants": ["बाहर बैठो"],
+      "context": ["directed"],
+      "notes": "Eat outside - caste discrimination"
+    },
+    {
+      "word": "अलग बर्तन",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Separate utensils - casteist practice"
+    }
+  ]
+}

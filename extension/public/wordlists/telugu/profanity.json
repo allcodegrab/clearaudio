@@ -1,0 +1,277 @@
+{
+  "version": "1.0.0",
+  "language": "te",
+  "category": "profanity",
+  "entries": [
+    {
+      "word": "లంజ",
+      "severity": "critical",
+      "variants": ["లంజా", "లంజకొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "దెంగు",
+      "severity": "critical",
+      "variants": ["దెంగే", "దెంగడం"],
+      "context": ["directed"]
+    },
+    {
+      "word": "పూకు",
+      "severity": "critical",
+      "variants": ["పూకులో"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "మొడ్డ",
+      "severity": "high",
+      "variants": ["మొడ్డలు"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "గుద్ద",
+      "severity": "high",
+      "variants": ["గుద్దలో"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "లంజాకొడకా",
+      "severity": "critical",
+      "variants": ["లంజా కొడకా"],
+      "context": ["directed"]
+    },
+    {
+      "word": "దొంగ",
+      "severity": "medium",
+      "variants": ["దొంగనాకొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "నీకొడుకు",
+      "severity": "medium",
+      "variants": ["నీ కొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "వెధవ",
+      "severity": "medium",
+      "variants": ["వెధవా", "వెధవలు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ముండా",
+      "severity": "critical",
+      "variants": ["ముండ", "ముండకొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "దరిద్రం",
+      "severity": "medium",
+      "variants": ["దరిద్రుడు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "గాడిద",
+      "severity": "medium",
+      "variants": ["గాడిదకొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "కుక్క",
+      "severity": "medium",
+      "variants": ["కుక్కా", "కుక్కకొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "పంది",
+      "severity": "medium",
+      "variants": ["పందికొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "బోడి",
+      "severity": "medium",
+      "variants": ["బోడిముండ"],
+      "context": ["directed"]
+    },
+    {
+      "word": "నాకొడుకు",
+      "severity": "high",
+      "variants": ["నా కొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "పో",
+      "severity": "low",
+      "variants": ["పోరా", "పోయ్"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "కొట్టు",
+      "severity": "medium",
+      "variants": ["కొడతా"],
+      "context": ["directed"]
+    },
+    {
+      "word": "చావు",
+      "severity": "medium",
+      "variants": ["చావరా", "చచ్చిపో"],
+      "context": ["directed"]
+    },
+    {
+      "word": "ఎదవ",
+      "severity": "medium",
+      "variants": ["ఎదవా"],
+      "context": ["directed"]
+    },
+    {
+      "word": "గొడ్డు",
+      "severity": "medium",
+      "variants": ["గొడ్డుబుద్ధి"],
+      "context": ["directed"]
+    },
+    {
+      "word": "మూర్ఖుడు",
+      "severity": "low",
+      "variants": ["మూర్ఖం"],
+      "context": ["directed"]
+    },
+    {
+      "word": "బుద్ధిలేనివాడు",
+      "severity": "low",
+      "variants": ["బుద్ధిలేని"],
+      "context": ["directed"]
+    },
+    {
+      "word": "పిచ్చి",
+      "severity": "low",
+      "variants": ["పిచ్చివాడు", "పిచ్చోడు"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "తిక్క",
+      "severity": "medium",
+      "variants": ["తిక్కోడు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "అసహ్యం",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "నీచం",
+      "severity": "medium",
+      "variants": ["నీచుడు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "హరామీ",
+      "severity": "high",
+      "variants": ["హరామ్‌ఖోర్"],
+      "context": ["directed"]
+    },
+    {
+      "word": "బాస్టర్డ్",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "నరకం",
+      "severity": "low",
+      "variants": ["నరకానికిపో"],
+      "context": ["directed"]
+    },
+    {
+      "word": "షటప్",
+      "severity": "low",
+      "variants": ["షట్ అప్"],
+      "context": ["directed"]
+    },
+    {
+      "word": "దుర్మార్గుడు",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "మోసగాడు",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "కపటి",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "అన్యాయం",
+      "severity": "low",
+      "variants": ["అన్యాయమైన"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "పొగరు",
+      "severity": "low",
+      "variants": ["పొగరుబోతు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "చెత్త",
+      "severity": "low",
+      "variants": ["చెత్తవాడు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "నక్క",
+      "severity": "medium",
+      "variants": ["నక్కొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "పాము",
+      "severity": "medium",
+      "variants": ["పాముకొడుకు"],
+      "context": ["directed"]
+    },
+    {
+      "word": "రాస్కల్",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "నీతిలేని",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "అసభ్యం",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "వెకిలి",
+      "severity": "medium",
+      "variants": ["వెకిలిగా"],
+      "context": ["directed"]
+    },
+    {
+      "word": "బఫూన్",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ఇడియట్",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    }
+  ]
+}

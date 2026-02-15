@@ -1,0 +1,24 @@
+{
+  "language": {
+    "code": "bn",
+    "name": "Bengali",
+    "nativeName": "বাংলা",
+    "script": "Bengali",
+    "direction": "ltr"
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2026-02-14",
+  "contributors": ["ShudhVaani Team"],
+  "coverage": {
+    "profanity": "complete",
+    "casteism": "none",
+    "sexism": "none",
+    "communalism": "none",
+    "aggression": "none"
+  },
+  "availableFiles": [
+    "profanity.json",
+    "banglish.json"
+  ],
+  "notes": "Bengali word lists with native script and romanized (Banglish) variants. Includes profanity terms."
+}

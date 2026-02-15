@@ -1,0 +1,735 @@
+{
+  "version": "1.0.0",
+  "language": "hi",
+  "category": "sexism",
+  "entries": [
+    {
+      "word": "रंडी",
+      "severity": "critical",
+      "variants": ["रण्डी", "रंडियां"],
+      "context": ["directed"],
+      "notes": "Severe misogynistic slur"
+    },
+    {
+      "word": "छिनाल",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Misogynistic slur"
+    },
+    {
+      "word": "वेश्या",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Prostitute - derogatory when used as slur"
+    },
+    {
+      "word": "तवायफ़",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Courtesan - derogatory"
+    },
+    {
+      "word": "कुलटा",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Unchaste woman - slur"
+    },
+    {
+      "word": "चरित्रहीन",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Characterless - used against women"
+    },
+    {
+      "word": "बदचलन",
+      "severity": "high",
+      "variants": ["बदचलनी"],
+      "context": ["directed"],
+      "notes": "Immoral conduct slur"
+    },
+    {
+      "word": "कुतिया",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Female dog - severe slur"
+    },
+    {
+      "word": "चुड़ैल",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Witch - misogynistic"
+    },
+    {
+      "word": "डायन",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Witch - misogynistic"
+    },
+    {
+      "word": "नागिन",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Female snake - venomous woman"
+    },
+    {
+      "word": "ज़हरीली",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Poisonous - used against women"
+    },
+    {
+      "word": "मनहूस औरत",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Unlucky woman - sexist superstition"
+    },
+    {
+      "word": "बांझ",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Barren - offensive when used as slur"
+    },
+    {
+      "word": "विधवा",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Widow - offensive when used negatively"
+    },
+    {
+      "word": "रंड",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Widow slur"
+    },
+    {
+      "word": "बुढ़िया",
+      "severity": "medium",
+      "variants": ["बूढ़ी औरत"],
+      "context": ["directed"],
+      "notes": "Old woman - ageist/sexist"
+    },
+    {
+      "word": "औरतों की तरह",
+      "severity": "medium",
+      "variants": ["लड़कियों की तरह"],
+      "context": ["directed"],
+      "notes": "Like women - gender-based insult"
+    },
+    {
+      "word": "नामर्द",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Not a man - toxic masculinity"
+    },
+    {
+      "word": "हिजड़ा",
+      "severity": "high",
+      "variants": ["हिजड़े"],
+      "context": ["directed"],
+      "notes": "Used as gender-based slur"
+    },
+    {
+      "word": "छक्का",
+      "severity": "high",
+      "variants": ["छक्के"],
+      "context": ["directed"],
+      "notes": "Gender-based slur"
+    },
+    {
+      "word": "मर्दानी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Masculine woman - gender policing"
+    },
+    {
+      "word": "जनानी",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Feminine man - slur"
+    },
+    {
+      "word": "चूड़ियाँ पहनो",
+      "severity": "medium",
+      "variants": ["चूड़ियां पहन लो"],
+      "context": ["directed"],
+      "notes": "Wear bangles - emasculating insult"
+    },
+    {
+      "word": "घर में बैठो",
+      "severity": "medium",
+      "variants": ["घर में रहो"],
+      "context": ["directed"],
+      "notes": "Stay home - sexist"
+    },
+    {
+      "word": "औरत की जगह",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Woman's place - sexist phrase"
+    },
+    {
+      "word": "चुप रहना सीखो",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Learn to be quiet - silencing"
+    },
+    {
+      "word": "बड़बोली",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Talkative woman - sexist"
+    },
+    {
+      "word": "बकवासी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Often gender-targeted"
+    },
+    {
+      "word": "गैर मर्द",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Non-man - gender slur"
+    },
+    {
+      "word": "लड़की होकर",
+      "severity": "medium",
+      "variants": ["लड़की है"],
+      "context": ["directed"],
+      "notes": "Being a girl - gender limitation"
+    },
+    {
+      "word": "शर्म करो",
+      "severity": "medium",
+      "variants": ["शर्म नहीं आती"],
+      "context": ["directed"],
+      "notes": "Feel ashamed - often sexist context"
+    },
+    {
+      "word": "बेशर्मी",
+      "severity": "medium",
+      "variants": ["बेशर्म"],
+      "context": ["directed"],
+      "notes": "Shameless - gender-targeted"
+    },
+    {
+      "word": "इज़्ज़त",
+      "severity": "low",
+      "variants": ["इज़्ज़त लुटना"],
+      "context": ["standalone"],
+      "notes": "Honor - often used sexistly"
+    },
+    {
+      "word": "बेइज़्ज़ती",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Dishonor - often gender-related"
+    },
+    {
+      "word": "कुलटी",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Unchaste - misogynistic"
+    },
+    {
+      "word": "पतुरिया",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Kept woman - slur"
+    },
+    {
+      "word": "दल्ली",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Female pimp - slur"
+    },
+    {
+      "word": "माल",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Object - objectifying women"
+    },
+    {
+      "word": "आइटम",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Item - objectifying women"
+    },
+    {
+      "word": "पटाना",
+      "severity": "medium",
+      "variants": ["पटाओ"],
+      "context": ["standalone"],
+      "notes": "Pick up - objectifying"
+    },
+    {
+      "word": "मस्त माल",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Hot stuff - objectifying"
+    },
+    {
+      "word": "तड़का",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Sizzling - objectifying"
+    },
+    {
+      "word": "बम",
+      "severity": "medium",
+      "variants": ["बम गर्ल"],
+      "context": ["directed"],
+      "notes": "Bomb - objectifying"
+    },
+    {
+      "word": "पत्थर",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Stone-hearted woman"
+    },
+    {
+      "word": "सुहागन",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Married woman - can be used sexistly"
+    },
+    {
+      "word": "पराई",
+      "severity": "medium",
+      "variants": ["पराया धन"],
+      "context": ["directed"],
+      "notes": "Someone else's property - sexist concept"
+    },
+    {
+      "word": "घर की इज़्ज़त",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "House's honor - sexist burden"
+    },
+    {
+      "word": "कुल की नाक",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Family's nose/honor"
+    },
+    {
+      "word": "खानदान की",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Of the family - honor context"
+    },
+    {
+      "word": "बाप दादा",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Patrilineal reference"
+    },
+    {
+      "word": "पुरुष प्रधान",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Male-dominated"
+    },
+    {
+      "word": "मर्द की बात",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Man's matter"
+    },
+    {
+      "word": "औरतों का काम",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Women's work - limiting"
+    },
+    {
+      "word": "घरेलू काम",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Housework - context dependent"
+    },
+    {
+      "word": "बर्तन धो",
+      "severity": "medium",
+      "variants": ["बर्तन मांज"],
+      "context": ["directed"],
+      "notes": "Wash dishes - sexist dismissal"
+    },
+    {
+      "word": "रोटी बना",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Make bread - context dependent"
+    },
+    {
+      "word": "झाड़ू लगा",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Sweep - dismissive"
+    },
+    {
+      "word": "औरत की अक्ल",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Woman's intelligence - sexist"
+    },
+    {
+      "word": "औरतों वाली बातें",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Women's talk - dismissive"
+    },
+    {
+      "word": "नखरे",
+      "severity": "low",
+      "variants": ["नखरेबाज़"],
+      "context": ["directed"],
+      "notes": "Tantrums - often gender-targeted"
+    },
+    {
+      "word": "ड्रामा",
+      "severity": "low",
+      "variants": ["ड्रामेबाज़"],
+      "context": ["directed"],
+      "notes": "Drama - often gender-targeted"
+    },
+    {
+      "word": "रोना धोना",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Crying - dismissive"
+    },
+    {
+      "word": "हिस्टीरिया",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Hysteria - sexist medical term"
+    },
+    {
+      "word": "पागल औरत",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Crazy woman"
+    },
+    {
+      "word": "झगड़ालू औरत",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Quarrelsome woman"
+    },
+    {
+      "word": "कर्कशा",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Shrew - misogynistic"
+    },
+    {
+      "word": "तुनक मिज़ाज",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Short-tempered - gender context"
+    },
+    {
+      "word": "भारी पड़ना",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Being heavy - burden context"
+    },
+    {
+      "word": "बोझ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Burden - often for daughters"
+    },
+    {
+      "word": "दहेज",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Dowry - oppressive system"
+    },
+    {
+      "word": "दहेज लाओ",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Bring dowry - illegal demand"
+    },
+    {
+      "word": "माँ बाप का बोझ",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Parents' burden"
+    },
+    {
+      "word": "लड़का होता तो",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "If it was a boy"
+    },
+    {
+      "word": "लड़की हो गई",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "It's a girl - disappointing tone"
+    },
+    {
+      "word": "बेटा चाहिए",
+      "severity": "medium",
+      "variants": ["बेटा हो"],
+      "context": ["standalone"],
+      "notes": "Want a son - sex preference"
+    },
+    {
+      "word": "वंश",
+      "severity": "low",
+      "variants": ["वंश चलाना"],
+      "context": ["standalone"],
+      "notes": "Lineage - patrilineal"
+    },
+    {
+      "word": "चिराग",
+      "severity": "low",
+      "variants": ["घर का चिराग"],
+      "context": ["standalone"],
+      "notes": "Lamp of house - son preference"
+    },
+    {
+      "word": "कुंवारी",
+      "severity": "low",
+      "variants": ["कुंवारा"],
+      "context": ["directed"],
+      "notes": "Unmarried - can be negative"
+    },
+    {
+      "word": "बूढ़ी कुंवारी",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Old unmarried woman - slur"
+    },
+    {
+      "word": "ब्याह नहीं हुआ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Not married - negative context"
+    },
+    {
+      "word": "कोई लेगा नहीं",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "No one will take you"
+    },
+    {
+      "word": "शादी कर लो",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Get married - pressure"
+    },
+    {
+      "word": "बच्चे करो",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Have children - reproductive pressure"
+    },
+    {
+      "word": "माँ बनो",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Become mother - context dependent"
+    },
+    {
+      "word": "पति की सेवा",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Serve husband - subservience"
+    },
+    {
+      "word": "पतिव्रता",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Devoted to husband - one-sided"
+    },
+    {
+      "word": "सास ससुर की सेवा",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Serve in-laws"
+    },
+    {
+      "word": "बहू का फ़र्ज़",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Daughter-in-law's duty"
+    },
+    {
+      "word": "ससुराल",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "In-laws' house - context"
+    },
+    {
+      "word": "मायका",
+      "severity": "low",
+      "variants": ["मायके जा"],
+      "context": ["directed"],
+      "notes": "Maternal home - dismissive context"
+    },
+    {
+      "word": "तलाक़शुदा",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Divorced - often stigmatized"
+    },
+    {
+      "word": "परित्यक्ता",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Abandoned woman - stigma"
+    },
+    {
+      "word": "दूसरी शादी",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Second marriage - stigma context"
+    },
+    {
+      "word": "कम उम्र में",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "At young age - context for marriage"
+    },
+    {
+      "word": "उम्र निकल रही",
+      "severity": "medium",
+      "variants": ["उम्र निकल गई"],
+      "context": ["directed"],
+      "notes": "Age passing - marriage pressure"
+    },
+    {
+      "word": "घर बसाओ",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Settle down - context"
+    },
+    {
+      "word": "अकेली औरत",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Single woman - stigma context"
+    },
+    {
+      "word": "बिना मर्द के",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Without a man - dependency"
+    },
+    {
+      "word": "कमज़ोर औरत",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Weak woman"
+    },
+    {
+      "word": "नाज़ुक",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Delicate - limiting"
+    },
+    {
+      "word": "अबला",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Helpless woman"
+    },
+    {
+      "word": "बेबस",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Helpless - context"
+    },
+    {
+      "word": "लाचार औरत",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Helpless woman"
+    }
+  ]
+}

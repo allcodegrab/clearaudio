@@ -1,0 +1,1017 @@
+{
+  "version": "1.0.0",
+  "language": "hi",
+  "category": "profanity",
+  "entries": [
+    {
+      "word": "भड़वा",
+      "severity": "critical",
+      "variants": ["भड़वे", "भड़वी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "रंडी",
+      "severity": "critical",
+      "variants": ["रंडियां", "रण्डी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "चूतिया",
+      "severity": "high",
+      "variants": ["चूतिये", "चूतड़"],
+      "context": ["directed"]
+    },
+    {
+      "word": "मादरचोद",
+      "severity": "critical",
+      "variants": ["मादर चोद", "एमसी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बहनचोद",
+      "severity": "critical",
+      "variants": ["बहन चोद", "बीसी", "भंचोड"],
+      "context": ["directed"]
+    },
+    {
+      "word": "गांड",
+      "severity": "high",
+      "variants": ["गांडू", "गाण्ड"],
+      "context": ["standalone", "directed"]
+    },
+    {
+      "word": "लंड",
+      "severity": "high",
+      "variants": ["लौड़ा", "लन्ड", "लौड़े"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "लौड़ा",
+      "severity": "high",
+      "variants": ["लौड़े", "लोड़ा"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "चूत",
+      "severity": "critical",
+      "variants": ["चूती"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "भोसड़ी",
+      "severity": "critical",
+      "variants": ["भोसड़ा", "भोसड़ीके", "भोसड़ी वाले"],
+      "context": ["directed"]
+    },
+    {
+      "word": "हरामी",
+      "severity": "high",
+      "variants": ["हरामज़ादा", "हरामज़ादी", "हराम का"],
+      "context": ["directed"]
+    },
+    {
+      "word": "कमीना",
+      "severity": "medium",
+      "variants": ["कमीने", "कमीनी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "कुत्ता",
+      "severity": "medium",
+      "variants": ["कुत्ते", "कुतिया"],
+      "context": ["directed"]
+    },
+    {
+      "word": "कुतिया",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "साला",
+      "severity": "medium",
+      "variants": ["साले", "साली"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "हलकट",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "बदमाश",
+      "severity": "medium",
+      "variants": ["बदमाशी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "गधा",
+      "severity": "low",
+      "variants": ["गधे", "गदहा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "उल्लू",
+      "severity": "low",
+      "variants": ["उल्लू का पठ्ठा", "उल्लू के पट्ठे"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बेवकूफ",
+      "severity": "low",
+      "variants": ["बेवकूफी"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "पागल",
+      "severity": "low",
+      "variants": ["पागलपन"],
+      "context": ["directed", "casual"]
+    },
+    {
+      "word": "मूर्ख",
+      "severity": "low",
+      "variants": ["मूर्खता"],
+      "context": ["directed"]
+    },
+    {
+      "word": "नालायक",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "निकम्मा",
+      "severity": "medium",
+      "variants": ["निकम्मे", "निकम्मी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "झूठा",
+      "severity": "low",
+      "variants": ["झूठी", "झूठे"],
+      "context": ["directed"]
+    },
+    {
+      "word": "चोर",
+      "severity": "low",
+      "variants": ["चोरी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "डाकू",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "गुंडा",
+      "severity": "medium",
+      "variants": ["गुंडे", "गुंडागर्दी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बदतमीज़",
+      "severity": "medium",
+      "variants": ["बदतमीज़ी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बेशर्म",
+      "severity": "medium",
+      "variants": ["बेशर्मी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "नीच",
+      "severity": "medium",
+      "variants": ["नीचता"],
+      "context": ["directed"]
+    },
+    {
+      "word": "घटिया",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "सड़ियल",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "गंवार",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "जाहिल",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "अनपढ़",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "भिखारी",
+      "severity": "medium",
+      "variants": ["भिखारिन"],
+      "context": ["directed"]
+    },
+    {
+      "word": "छिनाल",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "वेश्या",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "दल्ला",
+      "severity": "high",
+      "variants": ["दल्ली"],
+      "context": ["directed"]
+    },
+    {
+      "word": "तवायफ़",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "छक्का",
+      "severity": "high",
+      "variants": ["छक्के"],
+      "context": ["directed"],
+      "notes": "Derogatory term for transgender"
+    },
+    {
+      "word": "हिजड़ा",
+      "severity": "high",
+      "variants": ["हिजड़े"],
+      "context": ["directed"],
+      "notes": "Derogatory when used as insult"
+    },
+    {
+      "word": "नपुंसक",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "चमार",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Casteist slur - should be in casteism list"
+    },
+    {
+      "word": "झाटू",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "टट्टी",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "पेशाब",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "चड्डी",
+      "severity": "low",
+      "variants": [],
+      "context": ["casual"]
+    },
+    {
+      "word": "सूअर",
+      "severity": "medium",
+      "variants": ["सूअर का बच्चा"],
+      "context": ["directed"]
+    },
+    {
+      "word": "भैंस",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "बंदर",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "बेईमान",
+      "severity": "medium",
+      "variants": ["बेईमानी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "धोखेबाज़",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "नमकहराम",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "गद्दार",
+      "severity": "medium",
+      "variants": ["गद्दारी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "दुष्ट",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "पापी",
+      "severity": "medium",
+      "variants": ["पापन", "पापिन"],
+      "context": ["directed"]
+    },
+    {
+      "word": "राक्षस",
+      "severity": "medium",
+      "variants": ["राक्षसी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "शैतान",
+      "severity": "medium",
+      "variants": ["शैतानी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "भूत",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "चुड़ैल",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "डायन",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "चुगलखोर",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "घमंडी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "अहंकारी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "झूठी कसम",
+      "severity": "medium",
+      "variants": [],
+      "context": ["standalone"]
+    },
+    {
+      "word": "मर जा",
+      "severity": "high",
+      "variants": ["मर जाओ", "मर जाए"],
+      "context": ["directed"]
+    },
+    {
+      "word": "जहन्नुम",
+      "severity": "medium",
+      "variants": ["जहन्नुम में जाओ"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बेचारा",
+      "severity": "low",
+      "variants": ["बेचारी"],
+      "context": ["directed"],
+      "notes": "Can be condescending"
+    },
+    {
+      "word": "गंदा",
+      "severity": "low",
+      "variants": ["गंदी", "गंदे"],
+      "context": ["directed"]
+    },
+    {
+      "word": "सड़ा हुआ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "कीड़ा",
+      "severity": "low",
+      "variants": ["कीड़े"],
+      "context": ["directed"]
+    },
+    {
+      "word": "मक्खी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "बेकार",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "निठल्ला",
+      "severity": "medium",
+      "variants": ["निठल्ले"],
+      "context": ["directed"]
+    },
+    {
+      "word": "आवारा",
+      "severity": "medium",
+      "variants": ["आवारागर्दी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "लफंगा",
+      "severity": "medium",
+      "variants": ["लफंगे"],
+      "context": ["directed"]
+    },
+    {
+      "word": "लुच्चा",
+      "severity": "medium",
+      "variants": ["लुच्ची"],
+      "context": ["directed"]
+    },
+    {
+      "word": "लंपट",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "व्यभिचारी",
+      "severity": "medium",
+      "variants": ["व्यभिचारिणी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बलात्कारी",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "हत्यारा",
+      "severity": "high",
+      "variants": ["हत्यारिन"],
+      "context": ["directed"]
+    },
+    {
+      "word": "खूनी",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "जल्लाद",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "कसाई",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ज़हरीला",
+      "severity": "medium",
+      "variants": ["ज़हरीली"],
+      "context": ["directed"]
+    },
+    {
+      "word": "कलंक",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "कलमुँहा",
+      "severity": "medium",
+      "variants": ["कलमुँही"],
+      "context": ["directed"]
+    },
+    {
+      "word": "मनहूस",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "अपशगुन",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "अभागा",
+      "severity": "medium",
+      "variants": ["अभागी", "अभागिन"],
+      "context": ["directed"]
+    },
+    {
+      "word": "पाखंडी",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ढोंगी",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "मक्कार",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "चालाक",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "धूर्त",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "छलिया",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "कपटी",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "स्वार्थी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "लालची",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "कंजूस",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "मतलबी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "निर्लज्ज",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "बदज़ुबान",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "गालीबाज़",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "मुँहफट",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ज़बान दराज़",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "बकवास",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone", "directed"]
+    },
+    {
+      "word": "फ़ालतू",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "बेहूदा",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "तुच्छ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ओछा",
+      "severity": "medium",
+      "variants": ["ओछी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "गिरा हुआ",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "पतित",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "अधम",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "खड़ूस",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "चिड़चिड़ा",
+      "severity": "low",
+      "variants": ["चिड़चिड़ी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "झगड़ालू",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "कलहप्रिय",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ज़िद्दी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "हठी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "मूढ़",
+      "severity": "low",
+      "variants": ["मूढ़ता"],
+      "context": ["directed"]
+    },
+    {
+      "word": "मंदबुद्धि",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ableist term"
+    },
+    {
+      "word": "पागलखाने",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "दिमाग़ खराब",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "सनकी",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "विक्षिप्त",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "झक्की",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "फट पड़ी",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "बदसूरत",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "कुरूप",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "भद्दा",
+      "severity": "medium",
+      "variants": ["भद्दी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "मोटा",
+      "severity": "low",
+      "variants": ["मोटी"],
+      "context": ["directed"]
+    },
+    {
+      "word": "पतला",
+      "severity": "low",
+      "variants": ["पतली"],
+      "context": ["directed"]
+    },
+    {
+      "word": "काला",
+      "severity": "medium",
+      "variants": ["काली"],
+      "context": ["directed"],
+      "notes": "Colorist when used as insult"
+    },
+    {
+      "word": "करिया",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Colorist slur"
+    },
+    {
+      "word": "बौना",
+      "severity": "medium",
+      "variants": ["बौनी"],
+      "context": ["directed"],
+      "notes": "Ableist term"
+    },
+    {
+      "word": "लंगड़ा",
+      "severity": "high",
+      "variants": ["लंगड़ी"],
+      "context": ["directed"],
+      "notes": "Ableist slur"
+    },
+    {
+      "word": "अंधा",
+      "severity": "medium",
+      "variants": ["अंधी"],
+      "context": ["directed"],
+      "notes": "Ableist when used as insult"
+    },
+    {
+      "word": "बहरा",
+      "severity": "medium",
+      "variants": ["बहरी"],
+      "context": ["directed"],
+      "notes": "Ableist when used as insult"
+    },
+    {
+      "word": "गूंगा",
+      "severity": "medium",
+      "variants": ["गूंगी"],
+      "context": ["directed"],
+      "notes": "Ableist when used as insult"
+    },
+    {
+      "word": "अपाहिज",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Ableist slur"
+    },
+    {
+      "word": "विकलांग",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Neutral term but offensive as insult"
+    },
+    {
+      "word": "मारूँगा",
+      "severity": "medium",
+      "variants": ["मारूंगी", "मारें"],
+      "context": ["directed"]
+    },
+    {
+      "word": "काट दूंगा",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "जला दूंगा",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "खून पी जाऊंगा",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ज़िंदा नहीं छोड़ूंगा",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "देखता हूँ",
+      "severity": "low",
+      "variants": ["देख लेना"],
+      "context": ["directed"]
+    },
+    {
+      "word": "तेरी खैर नहीं",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "औकात",
+      "severity": "medium",
+      "variants": ["औकात में रह", "अपनी औकात में रह"],
+      "context": ["directed"]
+    },
+    {
+      "word": "बाप का माल",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "भाड़ में जा",
+      "severity": "high",
+      "variants": ["भाड़ में जाओ"],
+      "context": ["directed"]
+    },
+    {
+      "word": "निकल",
+      "severity": "low",
+      "variants": ["निकल जा", "यहां से निकल"],
+      "context": ["directed"]
+    },
+    {
+      "word": "भाग",
+      "severity": "low",
+      "variants": ["भाग जा", "भागो"],
+      "context": ["directed"]
+    },
+    {
+      "word": "चुप",
+      "severity": "low",
+      "variants": ["चुप रह", "चुप कर"],
+      "context": ["directed"]
+    },
+    {
+      "word": "मुँह बंद कर",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "थप्पड़ मारूंगा",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "जूता मारूंगा",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "नाली का कीड़ा",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "घृणित",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "निंदनीय",
+      "severity": "low",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "लानतमलामत",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "फिटकार",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "धिक्कार",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    }
+  ]
+}

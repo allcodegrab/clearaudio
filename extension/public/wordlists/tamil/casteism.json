@@ -1,0 +1,211 @@
+{
+  "version": "1.0.0",
+  "language": "ta",
+  "category": "casteism",
+  "entries": [
+    {
+      "word": "பறையன்",
+      "severity": "critical",
+      "variants": ["பறை", "பறச்சி"],
+      "context": ["directed"],
+      "notes": "Highly offensive caste slur"
+    },
+    {
+      "word": "சக்கிலி",
+      "severity": "critical",
+      "variants": ["சக்கிலியன்", "சக்கிலிச்சி"],
+      "context": ["directed"]
+    },
+    {
+      "word": "பள்ளன்",
+      "severity": "critical",
+      "variants": ["பள்ளர்", "பள்ளச்சி"],
+      "context": ["directed"]
+    },
+    {
+      "word": "அருந்ததியர்",
+      "severity": "high",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Used derogatorily to refer to specific community"
+    },
+    {
+      "word": "தீண்டாமை",
+      "severity": "high",
+      "variants": ["தீண்டத்தகாத"],
+      "context": ["standalone"],
+      "notes": "Untouchability concept"
+    },
+    {
+      "word": "கீழ்ஜாதி",
+      "severity": "high",
+      "variants": ["கீழ் ஜாதி", "கீழ்சாதி"],
+      "context": ["directed"]
+    },
+    {
+      "word": "மேல்ஜாதி",
+      "severity": "medium",
+      "variants": ["மேல் ஜாதி"],
+      "context": ["standalone"],
+      "notes": "Caste supremacist terminology"
+    },
+    {
+      "word": "ஜாதி வெறி",
+      "severity": "high",
+      "variants": ["சாதிவெறி"],
+      "context": ["standalone"]
+    },
+    {
+      "word": "குலம்",
+      "severity": "medium",
+      "variants": ["கீழ்க்குலம்"],
+      "context": ["directed"]
+    },
+    {
+      "word": "சண்டாளன்",
+      "severity": "critical",
+      "variants": ["சண்டாளி", "சண்டாள"],
+      "context": ["directed"],
+      "notes": "Derived from caste-based discrimination"
+    },
+    {
+      "word": "தாழ்த்தப்பட்ட",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory when used to insult"
+    },
+    {
+      "word": "ஒடுக்கப்பட்ட",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "அந்நியன்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Used to exclude based on caste"
+    },
+    {
+      "word": "வர்ணாசிரமம்",
+      "severity": "medium",
+      "variants": ["வர்ண ஆசிரமம்"],
+      "context": ["standalone"],
+      "notes": "Caste hierarchy justification"
+    },
+    {
+      "word": "பஞ்சமர்",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Fifth caste - derogatory term"
+    },
+    {
+      "word": "அடிமை ஜாதி",
+      "severity": "critical",
+      "variants": ["அடிமைச்சாதி"],
+      "context": ["directed"]
+    },
+    {
+      "word": "சேரி",
+      "severity": "high",
+      "variants": ["சேரிக்காரன்"],
+      "context": ["directed"],
+      "notes": "Used to demean people from certain areas"
+    },
+    {
+      "word": "கோத்திரம்",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Context-dependent - can be discriminatory"
+    },
+    {
+      "word": "குப்பை ஜாதி",
+      "severity": "critical",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "ஹரிஜன்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Considered patronizing by many"
+    },
+    {
+      "word": "நாடார்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "When used derogatorily"
+    },
+    {
+      "word": "வன்னியன்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "தேவர்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "கள்ளர்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Derogatory when used as insult"
+    },
+    {
+      "word": "மறவர்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"]
+    },
+    {
+      "word": "அக்கிரஹாரம்",
+      "severity": "low",
+      "variants": [],
+      "context": ["standalone"],
+      "notes": "Context-dependent"
+    },
+    {
+      "word": "மனுதர்மம்",
+      "severity": "high",
+      "variants": ["மனு ஸ்மிருதி"],
+      "context": ["standalone"],
+      "notes": "Caste hierarchy justification"
+    },
+    {
+      "word": "இழிஜாதி",
+      "severity": "critical",
+      "variants": ["இழிசாதி"],
+      "context": ["directed"]
+    },
+    {
+      "word": "நீசன்",
+      "severity": "high",
+      "variants": ["நீசி"],
+      "context": ["directed"]
+    },
+    {
+      "word": "தலித்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Offensive when used mockingly"
+    },
+    {
+      "word": "ஆதி திராவிடர்",
+      "severity": "medium",
+      "variants": [],
+      "context": ["directed"],
+      "notes": "Offensive when used mockingly"
+    }
+  ]
+}
