@@ -429,7 +429,7 @@ export const OFFSCREEN_REASONS = {
 /**
  * Offscreen document path
  */
-export const OFFSCREEN_DOCUMENT_PATH = 'offscreen/index.html';
+export const OFFSCREEN_DOCUMENT_PATH = 'src/offscreen/index.html';
 
 // =============================================================================
 // Timeouts and Intervals

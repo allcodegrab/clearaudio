@@ -86,6 +86,10 @@ export class AudioController {
       log.error('Failed to attach to media element', { error });
 
       // If we can't use Web Audio API, fall back to element volume control
+      // Store original volume so mute/duck can work via element.volume
+      if (!this.originalVolumes.has(element)) {
+        this.originalVolumes.set(element, element.volume);
+      }
       log.info('Using fallback volume control');
     }
   }

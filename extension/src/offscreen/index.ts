@@ -1,7 +1,23 @@
 /**
- * ShudhVaani - Offscreen Document
+ * ClearAudio - Offscreen Document
  * Handles audio processing, audio capture, and ML inference
  */
+
+// Configure Transformers.js environment BEFORE any imports that use it
+// This is required to load WASM files locally instead of from CDN
+// (Chrome extension CSP blocks external scripts)
+import { env } from '@huggingface/transformers';
+
+// Use bundled local models - no remote downloads needed
+env.allowRemoteModels = false; // Don't download from HuggingFace Hub
+env.allowLocalModels = true;
+
+// Set local model path to bundled models in extension
+env.localModelPath = chrome.runtime.getURL('models/');
+
+// Use local WASM backend files bundled with the extension
+// The WASM files are included in the build from node_modules
+env.backends.onnx.wasm.wasmPaths = chrome.runtime.getURL('assets/');
 
 import { logger } from '@/shared/utils/logger';
 import type {

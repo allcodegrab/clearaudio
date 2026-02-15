@@ -1,21 +1,63 @@
-import { defineConfig } from 'vite';
+import { defineConfig, type Plugin } from 'vite';
 import preact from '@preact/preset-vite';
 import { resolve } from 'path';
+import { copyFileSync, existsSync, mkdirSync } from 'fs';
 
 /**
- * Vite configuration for ShudhVaani Chrome Extension
+ * Custom plugin to copy ONNX Runtime WASM files to dist/assets
+ * These files are required for Transformers.js to work offline
+ */
+function copyOnnxWasmFiles(): Plugin {
+  return {
+    name: 'copy-onnx-wasm',
+    closeBundle() {
+      const assetsDir = resolve(__dirname, 'dist/assets');
+      if (!existsSync(assetsDir)) {
+        mkdirSync(assetsDir, { recursive: true });
+      }
+
+      // Copy ONNX WASM files from @huggingface/transformers
+      const transformersDistDir = resolve(
+        __dirname,
+        'node_modules/@huggingface/transformers/dist'
+      );
+
+      const filesToCopy = [
+        'ort-wasm-simd-threaded.jsep.wasm',
+        'ort-wasm-simd-threaded.jsep.mjs',
+      ];
+
+      for (const file of filesToCopy) {
+        const src = resolve(transformersDistDir, file);
+        const dest = resolve(assetsDir, file);
+        if (existsSync(src)) {
+          copyFileSync(src, dest);
+          console.log(`Copied ${file} to dist/assets/`);
+        } else {
+          console.warn(`Warning: ${file} not found in ${transformersDistDir}`);
+        }
+      }
+    },
+  };
+}
+
+/**
+ * Vite configuration for ClearAudio Chrome Extension
  *
  * This configuration handles:
  * - Multiple entry points (background, content, popup, options, offscreen)
  * - Preact JSX transformation
  * - Path aliases matching tsconfig.json
  * - Chrome extension specific build settings
+ *
+ * Note: Content script uses IIFE format since Chrome content scripts
+ * don't support ES modules.
  */
 export default defineConfig(({ mode }) => {
   const isDev = mode === 'development';
 
   return {
-    plugins: [preact()],
+    plugins: [preact(), copyOnnxWasmFiles()],
 
     resolve: {
       alias: {
@@ -42,8 +84,8 @@ export default defineConfig(({ mode }) => {
           // Background service worker
           background: resolve(__dirname, 'src/background/index.ts'),
 
-          // Content script
-          content: resolve(__dirname, 'src/content/index.ts'),
+          // Content script is built separately with IIFE format
+          // See vite.config.content.ts
 
           // Popup UI
           popup: resolve(__dirname, 'src/popup/index.html'),
@@ -76,10 +118,7 @@ export default defineConfig(({ mode }) => {
             return 'assets/[name]-[hash][extname]';
           },
 
-          // Avoid dynamic imports for extension compatibility
-          inlineDynamicImports: false,
-
-          // Ensure proper module format
+          // Ensure proper module format for background/pages (ES modules)
           format: 'es',
         },
       },

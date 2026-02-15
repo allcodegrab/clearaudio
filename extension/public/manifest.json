@@ -7,7 +7,7 @@
   "default_locale": "en",
 
   "author": "ClearAudio Team",
-  "homepage_url": "https://github.com/clearaudio/clearaudio",
+  "homepage_url": "https://github.com/allcodegrab/clearaudio",
 
   "icons": {
     "16": "icons/icon-16.png",
@@ -17,7 +17,7 @@
   },
 
   "action": {
-    "default_popup": "popup/index.html",
+    "default_popup": "src/popup/index.html",
     "default_icon": {
       "16": "icons/icon-16.png",
       "32": "icons/icon-32.png",
@@ -41,7 +41,7 @@
   ],
 
   "options_ui": {
-    "page": "options/index.html",
+    "page": "src/options/index.html",
     "open_in_tab": true
   },
 
@@ -74,7 +74,8 @@
     {
       "resources": [
         "models/*",
-        "offscreen/index.html"
+        "assets/*",
+        "src/offscreen/index.html"
       ],
       "matches": ["<all_urls>"]
     }
